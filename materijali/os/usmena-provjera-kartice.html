@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d1f30">
+<meta name="description" content="Interaktivne kartice za usmenu provjeru iz Operacijskih sustava: 10 kartica pojmova i 10 kartica razumijevanja, s pojedinačnim otkrivanjem odgovora.">
+<title>Usmena provjera | Operacijski sustavi</title>
+<style>
+:root {
+  color-scheme: light;
+  --ink:#142b3b;
+  --muted:#556b7b;
+  --edge:#dbe5eb;
+  --surface:#fff;
+  --base:#f0f5f8;
+  --navy:#10283b;
+  --blue:#176e9a;
+  --mint:#137766;
+  --violet:#6850a4;
+  --focus:#ffae33;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size:16px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--base); color:var(--ink); min-height:100vh; }
+button { font:inherit; cursor:pointer; }
+button:focus-visible { outline:3px solid var(--focus); outline-offset:3px; }
+button:disabled { cursor:not-allowed; opacity:.45; }
+.shell { max-width:1390px; margin:0 auto; padding:0 24px 32px; }
+.hero { background:var(--navy); color:white; padding:29px 0 26px; }
+.hero-inner { max-width:1390px; padding:0 24px; margin:auto; display:flex; justify-content:space-between; align-items:center; gap:25px; }
+.eyebrow { font-size:.78rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:#9ad5e9; margin:0 0 6px; }
+h1 { font-size:clamp(1.45rem,3vw,2.25rem); line-height:1.16; margin:0 0 9px; letter-spacing:-.045em; }
+.subtitle { color:#c3d6e1; margin:0; font-size:.97rem; }
+.hero-chip { border:1px solid #537086; color:#d8e9f1; border-radius:999px; font-weight:650; padding:10px 15px; white-space:nowrap; font-size:.84rem; }
+.controls { display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding:22px 0 17px; }
+.primary { border:0; border-radius:12px; background:var(--navy); color:white; padding:13px 21px; font-weight:750; box-shadow:0 3px 9px #0b2a3a1d; }
+.primary:hover { background:#19465e; }
+.secondary { border:1px solid #beced8; background:white; border-radius:12px; color:#28495e; padding:12px 14px; font-size:.88rem; font-weight:680; }
+.secondary:hover { background:#f4fbff; }
+.controls .push { margin-left:auto; }
+.status { display:flex; justify-content:space-between; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:16px; font-size:.82rem; color:var(--muted); }
+.status strong { font-weight:750; color:var(--ink); }
+.status-bar { width:90px; height:7px; border-radius:999px; background:#d8e5eb; display:inline-block; margin-left:6px; overflow:hidden; vertical-align:middle; }
+.status-fill { display:block; height:100%; background:#2c87af; width:10%; border-radius:inherit; transition:width 220ms ease; }
+.status-fill.r { background:#866bba; }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:21px; align-items:start; }
+.deck-card { border-radius:20px; background:var(--surface); border:1px solid var(--edge); box-shadow:0 8px 27px #28495e0f; overflow:hidden; min-width:0; }
+.deck-head { display:flex; align-items:flex-start; justify-content:space-between; gap:18px; padding:22px 25px 20px; background:#f1f8fc; border-bottom:1px solid #d8e8f2; }
+.deck-card.type-r .deck-head { background:#f5f2fb; border-color:#e5def0; }
+.deck-eyebrow { font-weight:800; letter-spacing:.1em; font-size:.74rem; text-transform:uppercase; color:var(--blue); margin:0 0 4px; }
+.deck-card.type-r .deck-eyebrow { color:var(--violet); }
+.deck-head h2 { font-size:clamp(1.28rem,2vw,1.7rem); margin:0; line-height:1.2; letter-spacing:-.025em; }
+.deck-id { background:var(--navy); color:#fff; border-radius:10px; font-size:1.05rem; font-weight:850; min-width:69px; text-align:center; padding:10px 11px; font-variant-numeric:tabular-nums; }
+.deck-card.type-r .deck-id { background:#5e4a96; }
+.deck-questions { padding:16px 22px 5px; }
+.qa { margin:0 0 13px; padding:16px 18px 13px; border:1px solid #e3eaf0; border-radius:14px; background:#fff; }
+.q-header { display:flex; gap:13px; align-items:baseline; margin-bottom:11px; }
+.q-n { flex:0 0 auto; font-size:.84rem; font-weight:850; color:var(--blue); }
+.type-r .q-n { color:var(--violet); }
+.question { font-size:1.035rem; line-height:1.43; font-weight:670; margin:0; overflow-wrap:anywhere; }
+.toggle { background:transparent; border:1px solid #cedce6; color:#286387; border-radius:9px; padding:8px 11px; font-size:.84rem; font-weight:700; margin-left:27px; }
+.type-r .toggle { color:#65459b; }
+.toggle:hover { background:#f0f7fb; }
+.answer { margin:11px 0 0 27px; padding:12px 14px; border-radius:9px; background:#e8f7f0; border-left:4px solid #22856c; line-height:1.48; font-size:.96rem; overflow-wrap:anywhere; }
+.answer[hidden] { display:none; }
+.answer-label { display:block; font-size:.74rem; font-weight:850; color:#176e54; margin-bottom:3px; text-transform:uppercase; letter-spacing:.05em; }
+.card-foot { display:flex; align-items:center; justify-content:space-between; padding:5px 25px 20px; gap:12px; }
+.reveal-count { font-size:.79rem; color:var(--muted); }
+.mini { border:0; background:transparent; color:#325a70; text-decoration:underline; text-underline-offset:3px; font-size:.82rem; padding:6px 0; font-weight:700; }
+.mini:hover { color:#124969; }
+.footnote { font-size:.78rem; line-height:1.4; color:#637889; margin:21px 0 0; }
+.large-text .question { font-size:1.24rem; }
+.large-text .answer { font-size:1.11rem; }
+.large-text .deck-head h2 { font-size:1.88rem; }
+.large-text .qa { padding:19px 18px 17px; }
+@media (max-width:870px){ .grid{grid-template-columns:1fr;} .hero-chip{display:none;} .controls .push{margin-left:0;} }
+@media (max-width:560px){ .shell,.hero-inner{padding-left:14px;padding-right:14px;} .hero{padding:22px 0 20px;} .controls{gap:8px;} .controls button{flex:1 1 42%;padding:11px 9px;} .primary{flex-basis:100%!important;} .deck-head{padding:17px 16px;} .deck-questions{padding:12px 11px 1px;} .qa{padding:13px 11px 11px;} .card-foot{padding:3px 16px 17px;} .question{font-size:.98rem;} .answer{margin-left:0;} .toggle{margin-left:0;} .status-bar{width:45px;} }
+@media print{ body{background:#fff;} .hero{background:#fff;color:#111;padding:4px 0 9px;} .hero .eyebrow,.hero-chip,.controls,.footnote{display:none!important;} .hero .subtitle{color:#333;} .shell,.hero-inner{max-width:none;padding:0;} .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;} .deck-card{box-shadow:none;border-color:#888;break-inside:avoid;} .deck-head{padding:8px 10px;} .deck-questions{padding:7px 9px 0;} .qa{padding:9px;margin-bottom:6px;break-inside:avoid;} .toggle,.mini,.card-foot{display:none!important;} .question{font-size:10pt;} .answer{font-size:9pt;padding:7px;margin:6px 0 0;} .status{margin:8px 0;font-size:9pt;} }
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} .status-fill{transition:none;} }
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div><p class="eyebrow">3. razred · 1. i 2. nastavna cjelina</p><h1>Operacijski sustavi – usmena provjera</h1><p class="subtitle">Jedna nasumična kartica s pojmovima i jedna s razumijevanjem</p></div>
+  <div class="hero-chip">20 kartica · 60 pitanja</div>
+ </div>
+</header>
+<main class="shell">
+ <section class="controls" aria-label="Upravljanje karticama">
+  <button type="button" class="primary" id="drawBoth">↻ &nbsp;Izvuci novi par</button>
+  <button type="button" class="secondary" id="drawP">Nova kartica pojmova</button>
+  <button type="button" class="secondary" id="drawR">Nova kartica razumijevanja</button>
+  <button type="button" class="secondary push" id="hideAll">Sakrij odgovore</button>
+  <button type="button" class="secondary" id="sizeToggle" aria-pressed="false">Povećaj tekst</button>
+ </section>
+ <div class="status" aria-live="polite"><span id="statusText">Priprema kartica…</span><span id="progressText"></span></div>
+ <div class="grid" aria-label="Izvučene kartice">
+  <section class="deck-card type-p" aria-label="Kartica pojmova">
+   <div class="deck-head"><div><p class="deck-eyebrow">Skupina A · Pojmovi</p><h2>Poznavanje pojmova</h2></div><div id="idP" class="deck-id" aria-live="polite">P—</div></div>
+   <div id="questionsP" class="deck-questions"></div>
+   <div class="card-foot"><span class="reveal-count" id="countP">0 od 3 odgovora otvoreno</span><button type="button" class="mini" data-collapse="P">Sakrij odgovore ove kartice</button></div>
+  </section>
+  <section class="deck-card type-r" aria-label="Kartica razumijevanja">
+   <div class="deck-head"><div><p class="deck-eyebrow">Skupina B · Razumijevanje</p><h2>Objašnjenja i razumijevanje</h2></div><div id="idR" class="deck-id" aria-live="polite">R—</div></div>
+   <div id="questionsR" class="deck-questions"></div>
+   <div class="card-foot"><span class="reveal-count" id="countR">0 od 3 odgovora otvoreno</span><button type="button" class="mini" data-collapse="R">Sakrij odgovore ove kartice</button></div>
+  </section>
+ </div>
+ <p class="footnote">Kartice se ne ponavljaju unutar istog kruga od 10 izvlačenja u pojedinoj skupini. Svi odgovori preuzeti su iz pripremljenog dokumenta s kratkim odgovorima. Aplikacija radi lokalno, bez mreže i instalacije.</p>
+</main>
+<script>
+"use strict";
+const DECKS = {"P":[{"id":"P01","items":[{"question":"Što je operacijski sustav?","answer":"OS je osnovni softver koji upravlja dijelovima računala i omogućuje rad programa."},{"question":"Što je proces?","answer":"Proces je program koji je pokrenut i trenutačno se izvodi."},{"question":"Što je virtualna memorija?","answer":"Virtualna memorija omogućuje svakom procesu vlastiti adresni prostor. Dio podataka po potrebi može biti na disku."}]},{"id":"P02","items":[{"question":"Što je jezgra operacijskog sustava?","answer":"Jezgra je glavni dio OS-a. Upravlja procesima, memorijom i uređajima."},{"question":"Što je prekid (interrupt)?","answer":"Prekid je signal zbog kojeg procesor privremeno zastaje kako bi obradio važan događaj."},{"question":"Što je dretva?","answer":"Dretva je dio procesa koji obavlja određeni posao. Više dretvi može raditi unutar istog procesa."}]},{"id":"P03","items":[{"question":"Što je BIOS/UEFI?","answer":"BIOS/UEFI je program ugrađen u računalo koji nakon uključivanja priprema opremu za pokretanje OS-a."},{"question":"Što je raspoređivanje procesa?","answer":"OS odlučuje koji će proces koristiti procesor i koliko dugo."},{"question":"Koja je uloga RAM-a?","answer":"RAM čuva podatke i programe dok rade. Isključivanjem računala njegov se sadržaj gubi."}]},{"id":"P04","items":[{"question":"Što je upravljački program (driver)?","answer":"Driver je program koji omogućuje OS-u da upravlja uređajem, npr. pisačem."},{"question":"Koja su osnovna stanja procesa?","answer":"Osnovna stanja su: spreman, izvodi se i čeka. Proces također nastaje i završava."},{"question":"Što je straničenje memorije?","answer":"Memorija se dijeli na manje dijelove – stranice – kojima OS lakše upravlja."}]},{"id":"P05","items":[{"question":"Koje su osnovne vrste operacijskih sustava?","answer":"OS-ovi se razlikuju prema namjeni, npr. za računala, mobitele, poslužitelje ili uređaje stvarnog vremena. Mogu biti i jednokorisnički ili višekorisnički."},{"question":"Što je hardverski prekid?","answer":"Hardverski prekid šalje uređaj, npr. tipkovnica pri pritisku tipke."},{"question":"Što je sinkronizacija dretvi?","answer":"Sinkronizacija usklađuje dretve da ne bi pogrešno mijenjale iste podatke."}]},{"id":"P06","items":[{"question":"Što je pokretački program (bootloader)?","answer":"Bootloader je program koji učitava jezgru operacijskog sustava pri pokretanju računala."},{"question":"Što je softverski prekid?","answer":"Softverski prekid nastaje izvođenjem programa, npr. posebnim zahtjevom za uslugu OS-a."},{"question":"Što je vremenski odsječak procesora?","answer":"Vremenski odsječak kratko je vrijeme koje proces dobije za rad na procesoru."}]},{"id":"P07","items":[{"question":"Koje su osnovne funkcije operacijskog sustava?","answer":"OS upravlja procesorom, memorijom, datotekama i uređajima te omogućuje rad i zaštitu programa."},{"question":"Što je prioritet prekida?","answer":"Prioritet pokazuje koji je prekid važniji i treba ga prije obraditi."},{"question":"Što je fizička memorija?","answer":"Fizička memorija je stvarni RAM ugrađen u računalo."}]},{"id":"P08","items":[{"question":"Što je korisnički način rada procesora?","answer":"U korisničkom načinu rada program ima ograničene ovlasti i za zaštićene radnje traži pomoć OS-a."},{"question":"Koja je razlika između programa i procesa?","answer":"Program je spremljen skup uputa, a proces je taj program dok se izvodi."},{"question":"Što je zamjenski prostor (swap)?","answer":"Swap je prostor na disku koji OS po potrebi koristi za dio memorijskih podataka."}]},{"id":"P09","items":[{"question":"Što je višekorisnički operacijski sustav?","answer":"Višekorisnički OS omogućuje rad više korisnika s odvojenim računima i pravima pristupa."},{"question":"Što je raspoređivač procesa?","answer":"Raspoređivač je dio OS-a koji bira koji će proces ili dretva dobiti procesor."},{"question":"Što je memorijska stranica?","answer":"Memorijska stranica je mali dio virtualne memorije kojim OS upravlja."}]},{"id":"P10","items":[{"question":"Što je korisničko sučelje operacijskog sustava?","answer":"Korisničko sučelje služi za rad s računalom. Može biti grafičko ili naredbeno."},{"question":"Koja je razlika između procesa i dretve?","answer":"Proces je pokrenuti program, a dretva je dio procesa koji izvršava zadatak."},{"question":"Što je radna, a što trajna memorija?","answer":"RAM čuva podatke tijekom rada, a SSD ili HDD ih čuva i nakon isključivanja računala."}]}],"R":[{"id":"R01","items":[{"question":"Objasni zašto računalo treba operacijski sustav.","answer":"OS upravlja opremom i omogućuje programima da je koriste bez izravnog upravljanja svakim uređajem."},{"question":"Objasni razliku između programa i procesa na primjeru.","answer":"Preglednik spremljen na disku je program. Kada ga otvorimo, pokreće se jedan ili više procesa."},{"question":"Zašto se računalo može usporiti kada ponestane RAM-a?","answer":"Kad RAM-a nema dovoljno, OS može koristiti disk, koji je sporiji. Zato programi sporije rade."}]},{"id":"R02","items":[{"question":"Objasni ulogu jezgre operacijskog sustava.","answer":"Jezgra upravlja procesima, memorijom i uređajima te obavlja važne zahtjeve programa."},{"question":"Kako procesor reagira na prekidni zahtjev?","answer":"Procesor privremeno prekine posao, obradi prekid i zatim nastavi rad kada može."},{"question":"Zašto jedan proces može imati više dretvi?","answer":"Zato što jedan program može obavljati više poslova, npr. učitavati stranicu i reagirati na klik."}]},{"id":"R03","items":[{"question":"Objasni osnovni redoslijed pokretanja računala.","answer":"BIOS/UEFI priprema računalo, bootloader učitava OS, a OS pokreće usluge i prikazuje prijavu ili radnu površinu."},{"question":"Kako OS omogućuje izvođenje više programa na jednoj procesorskoj jezgri?","answer":"OS brzo mijenja procese na procesoru pa izgleda kao da rade istodobno."},{"question":"Objasni razliku između fizičke i virtualne memorije.","answer":"Fizička memorija je stvarni RAM, a virtualna je memorijski prostor koji OS prikazuje svakom procesu."}]},{"id":"R04","items":[{"question":"Zašto su potrebni upravljački programi?","answer":"Svaki uređaj radi na svoj način. Driver omogućuje OS-u da mu šalje odgovarajuće naredbe."},{"question":"Objasni kako proces prelazi između osnovnih stanja.","answer":"Proces čeka procesor, zatim se izvodi. Ako čeka podatke, prelazi u čekanje pa se vraća u spremno stanje."},{"question":"Zašto se memorija dijeli na stranice?","answer":"Stranice omogućuju da OS lakše raspoređuje i premješta manje dijelove memorije."}]},{"id":"R05","items":[{"question":"Objasni razliku između jednokorisničkog i višekorisničkog OS-a.","answer":"Jednokorisnički OS namijenjen je jednom korisniku, a višekorisnički podržava više korisnika i njihova prava."},{"question":"Zašto prekidi imaju različite prioritete?","answer":"Zato što su neki događaji hitniji pa ih procesor mora prije obraditi."},{"question":"Zašto je potrebna sinkronizacija dretvi?","answer":"Bez sinkronizacije dretve mogu istodobno promijeniti isti podatak i napraviti pogrešku."}]},{"id":"R06","items":[{"question":"Koja je uloga BIOS-a/UEFI-ja, a koja pokretačkog programa?","answer":"BIOS/UEFI priprema opremu, a bootloader pokreće učitavanje jezgre OS-a."},{"question":"Objasni razliku između hardverskog i softverskog prekida.","answer":"Hardverski prekid dolazi od uređaja, a softverski nastaje izvođenjem programa."},{"question":"Kako se procesorsko vrijeme dijeli među procesima?","answer":"OS svakom procesu dodjeljuje kratko vrijeme na procesoru pa se procesi izmjenjuju."}]},{"id":"R07","items":[{"question":"Objasni kako OS upravlja procesorom, memorijom i uređajima.","answer":"OS dijeli procesorsko vrijeme, dodjeljuje RAM i upravlja uređajima preko drivera."},{"question":"Zašto procesor mora moći prekinuti trenutačni posao?","answer":"Da bi brzo reagirao na događaje uređaja, a ne stalno provjeravao što se događa."},{"question":"Zašto operacijski sustav nadzire memoriju procesa?","answer":"Da procesi ne bi mijenjali tuđe podatke i da bi se memorija pravilno dijelila."}]},{"id":"R08","items":[{"question":"Objasni što se događa kada proces čeka podatke s diska.","answer":"Proces čeka podatke, a OS u međuvremenu može pokrenuti drugi proces. Kad podaci stignu, prvi je opet spreman."},{"question":"Zašto aplikacije nemaju neograničen pristup hardveru?","answer":"Zato što bi jedan program mogao ometati druge ili oštetiti podatke i rad uređaja."},{"question":"Što se događa kada potrebni podaci nisu u RAM-u?","answer":"OS može učitati potrebnu stranicu s diska. Ako pristup nije moguć ili dopušten, nastaje pogreška."}]},{"id":"R09","items":[{"question":"Objasni razliku između operacijskog sustava osobnog računala i sustava stvarnog vremena.","answer":"Običan OS nastoji brzo reagirati, a OS stvarnog vremena mora reagirati unutar zadanog roka."},{"question":"Zašto je raspoređivanje procesa važno za odziv računala?","answer":"Jer OS mora dati procesor i drugim programima kako bi računalo ostalo odzivno."},{"question":"Zašto učestalo korištenje diska umjesto RAM-a usporava rad?","answer":"Zato što je disk sporiji od RAM-a pa programi moraju dulje čekati podatke."}]},{"id":"R10","items":[{"question":"Objasni razliku između grafičkog i naredbenog sučelja.","answer":"Grafičko sučelje koristi prozore i ikone, a naredbeno tekstualne naredbe."},{"question":"Što se može dogoditi ako dvije dretve istodobno mijenjaju isti podatak?","answer":"Jedna dretva može prebrisati promjenu druge pa rezultat bude pogrešan."},{"question":"Kako virtualna memorija pomaže pri izvođenju više programa?","answer":"Svaki proces ima svoj virtualni memorijski prostor, a OS može dio podataka privremeno držati na disku."}]}]};
+const deckState = { P: { bag: [], used: 0, current: null, previous: null }, R: { bag: [], used: 0, current: null, previous: null } };
+const $ = (id) => document.getElementById(id);
+
+function shuffledWithoutImmediateRepeat(type) {
+  const ids = DECKS[type].map(card => card.id);
+  for (let i = ids.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [ids[i], ids[j]] = [ids[j], ids[i]];
+  }
+  const previous = deckState[type].previous;
+  if (ids.length > 1 && ids[0] === previous) {
+    const swap = 1 + Math.floor(Math.random() * (ids.length - 1));
+    [ids[0], ids[swap]] = [ids[swap], ids[0]];
+  }
+  return ids;
+}
+function nextCard(type) {
+  const state = deckState[type];
+  if (state.bag.length === 0) { state.bag = shuffledWithoutImmediateRepeat(type); state.used = 0; }
+  const id = state.bag.shift();
+  state.used += 1;
+  state.previous = id;
+  state.current = DECKS[type].find(card => card.id === id);
+  renderCard(type);
+  renderStatus();
+}
+function renderCard(type) {
+  const card = deckState[type].current;
+  $("id" + type).textContent = card.id;
+  const root = $("questions" + type);
+  root.replaceChildren();
+  card.items.forEach((item, index) => {
+    const row = document.createElement("article");
+    row.className = "qa";
+    const head = document.createElement("div"); head.className = "q-header";
+    const number = document.createElement("span"); number.className = "q-n"; number.textContent = (index + 1) + ".";
+    const question = document.createElement("p"); question.className = "question"; question.textContent = item.question;
+    head.append(number, question);
+    const button = document.createElement("button"); button.type = "button"; button.className = "toggle";
+    button.textContent = "Otkrij odgovor";
+    const answerId = "answer-" + type + "-" + index;
+    button.setAttribute("aria-controls", answerId);
+    button.setAttribute("aria-expanded", "false");
+    const answer = document.createElement("div"); answer.className = "answer"; answer.id = answerId; answer.hidden = true;
+    const label = document.createElement("span"); label.className = "answer-label"; label.textContent = "Odgovor";
+    const body = document.createElement("span"); body.textContent = item.answer;
+    answer.append(label, body);
+    button.addEventListener("click", () => {
+      const isOpen = !answer.hidden;
+      answer.hidden = isOpen;
+      button.textContent = isOpen ? "Otkrij odgovor" : "Sakrij odgovor";
+      button.setAttribute("aria-expanded", String(!isOpen));
+      updateCount(type);
+    });
+    row.append(head, button, answer);
+    root.append(row);
+  });
+  updateCount(type);
+}
+function updateCount(type) {
+  const container = $("questions" + type);
+  const count = [...container.querySelectorAll(".answer")].filter(el => !el.hidden).length;
+  $("count" + type).textContent = count + " od 3 odgovora otkriveno";
+}
+function hideAll(type) {
+  const types = type ? [type] : ["P", "R"];
+  for (const selected of types) {
+    const root = $("questions" + selected);
+    root.querySelectorAll(".answer").forEach(el => { el.hidden = true; });
+    root.querySelectorAll(".toggle").forEach(el => { el.textContent = "Otkrij odgovor"; el.setAttribute("aria-expanded", "false"); });
+    updateCount(selected);
+  }
+}
+function renderStatus() {
+  $("statusText").textContent = (deckState.P.current && deckState.R.current) ? "Izvučeno: " + deckState.P.current.id + " i " + deckState.R.current.id : "Priprema kartica…";
+  $("progressText").textContent = "Krug bez ponavljanja: pojmovi " + deckState.P.used + "/10 · razumijevanje " + deckState.R.used + "/10";
+}
+$("drawBoth").addEventListener("click", () => { nextCard("P"); nextCard("R"); });
+$("drawP").addEventListener("click", () => nextCard("P"));
+$("drawR").addEventListener("click", () => nextCard("R"));
+$("hideAll").addEventListener("click", () => hideAll());
+document.querySelectorAll("[data-collapse]").forEach(button => button.addEventListener("click", () => hideAll(button.dataset.collapse)));
+$("sizeToggle").addEventListener("click", () => {
+  const large = document.body.classList.toggle("large-text");
+  $("sizeToggle").textContent = large ? "Smanji tekst" : "Povećaj tekst";
+  $("sizeToggle").setAttribute("aria-pressed", String(large));
+});
+nextCard("P"); nextCard("R");
+</script>
+</body>
+</html>

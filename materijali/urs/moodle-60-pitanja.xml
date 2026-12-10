@@ -1,0 +1,4075 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Pojmovi/1.1 Struktura URS-a – model i definicije</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Pojmovi. 1.1 Struktura URS-a – model i definicije. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P01 | 1.1 | Definicija URS-a</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je ugradbeni računalni sustav (URS)?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Računalni sustav ugrađen u uređaj radi obavljanja određene zadaće.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P01</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Računalni sustav koji za rad obvezno mora biti povezan s internetom.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Računalni sustav namijenjen pokretanju svih vrsta korisničkih programa.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Računalni sustav koji služi isključivo za pohranu sigurnosnih kopija.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Računalni sustav ugrađen u uređaj radi obavljanja određene zadaće.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.1 Struktura URS-a – model i definicije</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P02 | 1.1 | URS i računalo opće namjene</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Po čemu se URS razlikuje od računala opće namjene?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: URS je namijenjen određenoj zadaći, a računalo opće namjene različitim zadaćama.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P02</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>URS ne koristi programe, a računalo opće namjene koristi programe.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>URS je namijenjen određenoj zadaći, a računalo opće namjene različitim zadaćama.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>URS obrađuje samo analogne, a računalo opće namjene samo digitalne podatke.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>URS uvijek ima snažniji procesor od računala opće namjene.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.1 Struktura URS-a – model i definicije</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P04 | 1.1 | Osnovni funkcionalni dijelovi</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koji opis navodi osnovne funkcionalne dijelove URS-a?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Ulazni dio, upravljački dio za obradu podataka i izlazni dio.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P04</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Internetski preglednik, poslužitelj i mrežna stranica.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Zaslon, tipkovnica i miš kao obvezni dijelovi svakog sustava.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tvrdi disk, pisač i skener kao obvezni dijelovi svakog sustava.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ulazni dio, upravljački dio za obradu podataka i izlazni dio.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.1 Struktura URS-a – model i definicije</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P12 | 1.1 | Povezivanje s fizičkim svijetom</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Kako URS prima informacije iz fizičkog svijeta i djeluje na njega?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzorima prima informacije, a aktuatorima djeluje na okolinu.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P12</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzorima prima informacije, a aktuatorima djeluje na okolinu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memorijom mjeri fizikalne veličine, a programom izravno pokreće teret.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Zaslonom prima sve informacije, a napajanjem donosi upravljačke odluke.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Aktuatorima prima informacije, a senzorima djeluje na okolinu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.1 Struktura URS-a – model i definicije</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Pojmovi/1.2 Jednostavni primjeri URS-a</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Pojmovi. 1.2 Jednostavni primjeri URS-a. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P03 | 1.2 | Primjeri uređaja s URS-om</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koja skupina uređaja sadrži primjere ugradbenih računalnih sustava?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Perilica rublja, digitalni termostat i upravljačka jedinica automobila.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P03</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tipkovnica bez elektronike, običan prekidač i produžni kabel.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mehanički sat, ručna pumpa i običan živin termometar.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Perilica rublja, digitalni termostat i upravljačka jedinica automobila.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Otpornik, spojni vodič i eksperimentalna pločica.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.2 Jednostavni primjeri URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P05 | 1.2 | Model automatskog grijanja</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koji je ispravan slijed ulaza, obrade i izlaza u sustavu automatskog grijanja?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor mjeri temperaturu, mikroupravljač obrađuje podatak, grijač se uključuje.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P05</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Grijač mjeri temperaturu, senzor obrađuje podatak, mikroupravljač grije.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mikroupravljač mjeri temperaturu bez senzora, grijač pohranjuje podatak.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor mjeri temperaturu, mikroupravljač obrađuje podatak, grijač se uključuje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor uključuje program, grijač obrađuje podatak, zaslon mjeri temperaturu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.2 Jednostavni primjeri URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Pojmovi/1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Pojmovi. 1.3 Tehnička izvedba upravljačkog dijela URS-a. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P06 | 1.3 | Mikroupravljač</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je mikroupravljač?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Integrirani sklop koji objedinjuje procesorsku jezgru, memoriju i periferne sklopove.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P06</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Integrirani sklop koji služi isključivo za pojačavanje izlaznog napona.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Elektronički element koji pretvara samo izmjeničnu struju u istosmjernu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Elektronički element koji služi isključivo za prikaz izmjerenih vrijednosti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Integrirani sklop koji objedinjuje procesorsku jezgru, memoriju i periferne sklopove.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P07 | 1.3 | Mikroprocesor i mikroupravljač</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koja je osnovna razlika između mikroprocesora i mikroupravljača?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Mikroupravljač uz procesorsku jezgru obično sadrži memoriju i periferne sklopove.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P07</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mikroprocesor obrađuje digitalne podatke, a mikroupravljač samo analogne signale.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mikroprocesor izvršava programe, a mikroupravljač radi isključivo bez programa.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mikroupravljač služi samo za računanje, a mikroprocesor samo za upravljanje motorima.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mikroupravljač uz procesorsku jezgru obično sadrži memoriju i periferne sklopove.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P08 | 1.3 | Uloga memorije</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koja je uloga memorije u mikroupravljaču?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Pohranjuje programske naredbe i podatke potrebne za rad sustava.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P08</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pretvara električni signal senzora u mehaničko gibanje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Štiti sve priključke od pogrešno spojenog napajanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Povećava struju kojom se izravno napajaju priključeni motori.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pohranjuje programske naredbe i podatke potrebne za rad sustava.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P09 | 1.3 | Sklopovlje i programska podrška</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što su sklopovlje i programska podrška URS-a?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Sklopovlje su fizičke komponente, a programska podrška naredbe koje određuju rad.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P09</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Sklopovlje su fizičke komponente, a programska podrška naredbe koje određuju rad.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sklopovlje su programske naredbe, a programska podrška fizičke komponente.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sklopovlje su samo vodiči, a programska podrška svi integrirani sklopovi.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sklopovlje su samo senzori, a programska podrška svi izlazni elementi.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P10 | 1.3 | Sučelje</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je sučelje u ugradbenom računalnom sustavu?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Način povezivanja i razmjene signala između dijelova sustava.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P10</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Način povezivanja i razmjene signala između dijelova sustava.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Program koji automatski uklanja sve pogreške u električnom spoju.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Izvor napajanja koji svakom elementu daje jednak napon.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dio memorije namijenjen isključivo čuvanju izmjerenih vrijednosti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P11 | 1.3 | Ulazni i izlazni priključci</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Čemu služe ulazni i izlazni priključci mikroupravljača?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Ulazni primaju signale, a izlazni šalju upravljačke signale.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P11</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ulazni pohranjuju program, a izlazni pohranjuju izmjerene podatke.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ulazni primaju signale, a izlazni šalju upravljačke signale.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ulazni prikazuju rezultate, a izlazni mjere fizikalne veličine.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ulazni napajaju motore, a izlazni služe isključivo za uzemljenje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Pojmovi/2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Pojmovi. 2.1 Senzori pomaka i tlaka – karakteristike i primjena. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi. Uključena su opća svojstva senzora: izlazni signal, mjerni raspon, osjetljivost i točnost.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P13 | 2.1 | Senzor</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je senzor?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Element koji fizikalnu veličinu pretvara u signal prikladan za daljnju obradu.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P13</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Element koji fizikalnu veličinu pretvara u signal prikladan za daljnju obradu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Element koji povećava snagu napajanja svih priključenih trošila.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Element koji pohranjuje programske naredbe za upravljanje sustavom.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Element koji upravljački signal pretvara isključivo u mehaničko gibanje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P14 | 2.1 | Analogni i digitalni izlaz senzora</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koja je razlika između analognog i digitalnog izlaznog signala senzora?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Analogni može poprimati kontinuiran raspon vrijednosti, a digitalni koristi diskretna stanja.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P14</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Analogni ima samo dva stanja, a digitalni može poprimati sve vrijednosti napona.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Analogni može poprimati kontinuiran raspon vrijednosti, a digitalni koristi diskretna stanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Analogni se prenosi samo bežično, a digitalni samo spojnim vodičima.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Analogni uvijek predstavlja temperaturu, a digitalni uvijek predstavlja tlak.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P15 | 2.1 | Mjerni raspon senzora</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je mjerni raspon senzora?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Interval između najmanje i najveće vrijednosti koju senzor može mjeriti prema specifikaciji.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P15</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Broj senzora koji se mogu istodobno priključiti na jedan sustav.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Vrijeme potrebno da se izmjerena vrijednost prikaže na zaslonu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Interval između najmanje i najveće vrijednosti koju senzor može mjeriti prema specifikaciji.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Razlika između napona napajanja senzora i napona napajanja mikroupravljača.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P16 | 2.1 | Osjetljivost senzora</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je osjetljivost senzora?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Promjena izlaznog signala u odnosu na promjenu mjerene veličine.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P16</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ukupan broj mjerenja koja senzor može pohraniti u memoriju.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Vrijeme tijekom kojega senzor može raditi bez isključivanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Promjena izlaznog signala u odnosu na promjenu mjerene veličine.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Najveća vrijednost napona napajanja koju senzor može podnijeti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P17 | 2.1 | Točnost senzora</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što označuje točnost senzora?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Koliko je izmjerena vrijednost bliska stvarnoj vrijednosti mjerene veličine.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P17</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Koliko električne energije senzor potroši tijekom jednog mjerenja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Koliko različitih fizikalnih veličina senzor može istodobno mjeriti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Koliko je izmjerena vrijednost bliska stvarnoj vrijednosti mjerene veličine.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Koliko se puta u sekundi izmjerena vrijednost prikazuje na zaslonu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P18 | 2.1 | Senzor pomaka</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što mjeri senzor pomaka?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Promjenu položaja objekta u odnosu na referentni položaj.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P18</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Količinu topline koju objekt predaje svojoj okolini.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Promjenu položaja objekta u odnosu na referentni položaj.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Silu koja djeluje na jedinicu površine objekta.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Visinu tekućine u odnosu na dno spremnika.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P19 | 2.1 | Primjena senzora tlaka</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Gdje je prikladno primijeniti senzor tlaka?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Za mjerenje tlaka zraka u pneumatskom sustavu.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P19</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Za mjerenje kuta zakreta osovine elektromotora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Za mjerenje osvijetljenosti radne površine.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Za mjerenje brzine vrtnje ventilatora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Za mjerenje tlaka zraka u pneumatskom sustavu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Pojmovi/2.2 Senzori razine i temperature – karakteristike i primjena</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Pojmovi. 2.2 Senzori razine i temperature – karakteristike i primjena. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P20 | 2.2 | Senzor razine</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Čemu služi senzor razine u spremniku vode?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Određuje visinu vode ili otkriva dosezanje zadane razine.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P20</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Određuje električnu snagu pumpe koja puni spremnik.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Određuje brzinu vrtnje motora koji pokreće pumpu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Određuje temperaturu vode neovisno o njezinoj visini.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Određuje visinu vode ili otkriva dosezanje zadane razine.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.2 Senzori razine i temperature – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P21 | 2.2 | Senzor temperature</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što mjeri senzor temperature?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Toplinsko stanje tijela ili okoline izraženo temperaturom.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P21</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ukupnu količinu električne energije koju troši uređaj.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Silu kojom tekućina djeluje na stijenku spremnika.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Toplinsko stanje tijela ili okoline izraženo temperaturom.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Udaljenost između promatranog objekta i senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.2 Senzori razine i temperature – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Pojmovi/2.3 Izvršni elementi, aktuatori i sučelja</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Pojmovi. 2.3 Izvršni elementi, aktuatori i sučelja. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P22 | 2.3 | Aktuator</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je aktuator?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Izvršni element koji na temelju upravljačkog signala ostvaruje fizičko djelovanje.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P22</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Izvršni element koji na temelju upravljačkog signala ostvaruje fizičko djelovanje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Komunikacijski element koji isključivo prima podatke sa senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memorijski element koji trajno pohranjuje programske naredbe.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mjerni element koji fizikalnu veličinu pretvara u ulazni signal.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P23 | 2.3 | Senzor i aktuator</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koja je razlika između senzora i aktuatora?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor prikuplja informacije o okolini, a aktuator ostvaruje djelovanje na okolinu.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P23</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor služi samo za temperaturu, a aktuator samo za pokretanje motora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor uvijek daje digitalni signal, a aktuator uvijek prima analogni signal.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor prikuplja informacije o okolini, a aktuator ostvaruje djelovanje na okolinu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor izvršava programske naredbe, a aktuator pohranjuje rezultate mjerenja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P24 | 2.3 | Elektromehanički relej</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što je elektromehanički relej?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Električno upravljana sklopka čiji se kontakti preklapaju djelovanjem elektromagneta.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P24</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Poluvodički pokazni element koji svijetli pri prolasku struje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Električno upravljana sklopka čiji se kontakti preklapaju djelovanjem elektromagneta.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Elektronički senzor koji mjeri struju kroz priključeni teret.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memorijski sklop koji pohranjuje stanje izlaza nakon nestanka napajanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P25 | 2.3 | Elektromotor kao izvršni element</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koja je uloga elektromotora kao izvršnog elementa?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Pretvara električnu energiju u mehaničko gibanje.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P25</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pretvara mehaničko gibanje u podatak o temperaturi.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pretvara električnu energiju isključivo u svjetlost.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pretvara električnu energiju u mehaničko gibanje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pretvara upravljački program u digitalni mjerni signal.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P28 | 2.3 | Vrste električnih tereta</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Koji opis ispravno razlikuje otpornički, kapacitivni i induktivni teret?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Otpornički troši energiju, kapacitivni je pohranjuje u električnom, a induktivni u magnetskom polju.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P28</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Otpornički pohranjuje energiju u magnetskom, kapacitivni troši energiju, a induktivni je pohranjuje u električnom polju.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Otpornički pohranjuje energiju u električnom, kapacitivni u magnetskom polju, a induktivni samo troši energiju.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Otpornički troši energiju, kapacitivni je pohranjuje u električnom, a induktivni u magnetskom polju.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Otpornički, kapacitivni i induktivni teret jednako se ponašaju pri svim promjenama napona i struje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P29 | 2.3 | Pogonski sklop motora</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto se motor obično povezuje s mikroupravljačem preko pogonskog sklopa?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Motor obično zahtijeva veću struju nego što je izlaz mikroupravljača može sigurno dati.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P29</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Motor može raditi samo ako je priključen izravno na memoriju mikroupravljača.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Motor obično zahtijeva veću struju nego što je izlaz mikroupravljača može sigurno dati.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pogonski sklop služi isključivo za pohranu programa za pokretanje motora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pogonski sklop uklanja potrebu za izvorom električne energije za motor.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P30 | 2.3 | Zaštitna dioda</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Čemu služi zaštitna dioda paralelno sa zavojnicom istosmjernog releja?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Ograničava prenapon nastao pri isključivanju struje kroz zavojnicu.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P30</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ograničava prenapon nastao pri isključivanju struje kroz zavojnicu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Omogućuje izravno napajanje bilo kojeg releja iz GPIO priključka.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Povećava napon zavojnice tijekom svakog uključivanja releja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pretvara istosmjernu struju zavojnice u izmjeničnu struju.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Pojmovi/2.4 Pokazni elementi – LED i zasloni</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Pojmovi. 2.4 Pokazni elementi – LED i zasloni. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P26 | 2.4 | Pokazni elementi</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Čemu služe pokazni elementi poput LED-a i zaslona?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Prikazuju stanje sustava, poruke ili izmjerene vrijednosti.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P26</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Prikazuju stanje sustava, poruke ili izmjerene vrijednosti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pohranjuju glavni program i zamjenjuju memoriju mikroupravljača.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mjere fizikalne veličine i zamjenjuju sve ulazne senzore.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Povećavaju izlaznu struju i zamjenjuju pogonski sklop motora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.4 Pokazni elementi – LED i zasloni</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-P27 | 2.4 | Serijski otpornik uz LED</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto se uz LED spaja serijski otpornik?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Ograničava struju kroz LED na prikladnu vrijednost.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_P27</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Omogućuje da LED jednako radi pri oba polariteta napajanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Ograničava struju kroz LED na prikladnu vrijednost.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Povećava struju kroz LED do najveće moguće vrijednosti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pretvara istosmjerni napon napajanja u izmjenični napon.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Pojmovi</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.4 Pokazni elementi – LED i zasloni</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Razumijevanje/1.1 Struktura URS-a – model i definicije</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Razumijevanje. 1.1 Struktura URS-a – model i definicije. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R03 | 1.1 | Potreba za ulaznim podatkom</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto mikroupravljaču za automatsko uključivanje ventilatora treba podatak sa senzora temperature?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Bez tog podatka ne može odlučivati prema stvarnoj temperaturi.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R03</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor zamjenjuje program za upravljanje ventilatorom.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Bez tog podatka ne može odlučivati prema stvarnoj temperaturi.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor osigurava svu električnu energiju potrebnu ventilatoru.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Bez tog podatka ne može izvršavati nijednu programsku naredbu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.1 Struktura URS-a – model i definicije</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R09 | 1.1 | Tipkalo kao ulaz i LED kao izlaz</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tipkalo je priključeno na ulaz mikroupravljača, a LED na izlaz. Koji opis odgovara takvom spoju?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Mikroupravljač očitava tipkalo i šalje signal za upravljanje LED-om.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R09</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>LED određuje stanje tipkala bez sudjelovanja mikroupravljača.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tipkalo pohranjuje program kojim LED upravlja mikroupravljačem.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mikroupravljač očitava tipkalo i šalje signal za upravljanje LED-om.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mikroupravljač šalje izmjerenu temperaturu tipkalu i očitava LED.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.1 Struktura URS-a – model i definicije</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Razumijevanje/1.2 Jednostavni primjeri URS-a</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Razumijevanje. 1.2 Jednostavni primjeri URS-a. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R01 | 1.2 | Upravljački sustav perilice</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto je upravljački sustav perilice rublja primjer ugradbenog računalnog sustava?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Izvršava određene zadaće upravljanja unutar perilice.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R01</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Služi prvenstveno za pohranu korisničkih dokumenata.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Omogućuje korisniku pokretanje svih računalnih programa.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Radi isključivo dok je perilica povezana s internetom.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Izvršava određene zadaće upravljanja unutar perilice.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.2 Jednostavni primjeri URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R02 | 1.2 | Uloge dijelova automatskih vrata</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Automatska vrata imaju senzor prisutnosti, mikroupravljač i motor. Koji opis ispravno povezuje njihove uloge?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor otkriva osobu, mikroupravljač donosi odluku, motor pomiče vrata.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R02</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor pomiče vrata, mikroupravljač otkriva osobu, motor donosi odluku.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor otkriva osobu, mikroupravljač donosi odluku, motor pomiče vrata.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor donosi odluku, mikroupravljač pomiče vrata, motor otkriva osobu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor pohranjuje program, mikroupravljač napaja zgradu, motor mjeri udaljenost.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.2 Jednostavni primjeri URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Razumijevanje/1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Razumijevanje. 1.3 Tehnička izvedba upravljačkog dijela URS-a. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R04 | 1.3 | Pogrešan programski uvjet</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sustav ispravno očitava temperaturu, ali zbog pogrešnog uvjeta uključuje grijanje kada je prevruće. Što prvenstveno treba provjeriti?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Programski uvjet koji određuje uključivanje grijanja.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R04</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Napajanje jer ono određuje značenje izmjerene temperature.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Zaslon jer on odlučuje kada će se grijanje uključiti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Programski uvjet koji određuje uključivanje grijanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mjerni raspon senzora jer on određuje programski uvjet.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R05 | 1.3 | Prikladnost mikroupravljača</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto je mikroupravljač prikladan za upravljanje jednostavnim kućanskim uređajem?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: U jednom sklopu objedinjuje obradu, memoriju i priključke za povezivanje.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R05</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može izravno napajati svaki motor bez dodatnih sklopova.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ne zahtijeva program jer sam prepoznaje namjenu uređaja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Omogućuje rad svih senzora bez električnog napajanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>U jednom sklopu objedinjuje obradu, memoriju i priključke za povezivanje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R06 | 1.3 | Pohrana postavke bez napajanja</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Uređaj treba zapamtiti zadanu temperaturu i nakon isključivanja napajanja. Kakva je memorija potrebna za taj podatak?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Memorija koja zadržava podatke bez napajanja.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R06</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memorija koja podatke čuva samo dok postoji napajanje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memorija koja se koristi isključivo za privremene izračune.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Memorija koja podatke briše nakon svakog očitanja senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Memorija koja zadržava podatke bez napajanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R07 | 1.3 | Promjena programske podrške</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Na postojećem sklopu promijenjen je program tako da se upozorenje uključuje pri nižoj temperaturi. Što je promijenjeno?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Programska podrška koja određuje ponašanje sustava.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R07</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Sklopovlje jer je promijenjen način ponašanja uređaja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor jer sada fizički mjeri drukčiju temperaturu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Programska podrška koja određuje ponašanje sustava.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Napajanje jer sada određuje novi prag upozorenja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R08 | 1.3 | Jednak oblik priključka</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Dva modula imaju jednak oblik priključka. Zašto ih ipak ne treba odmah spojiti?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Jednak oblik ne jamči jednake napone ni raspored priključaka.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R08</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Jednak oblik jamči spojivost samo ako su moduli iste boje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Jednak oblik znači da se signalni priključci mogu proizvoljno zamijeniti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Jednak oblik znači da oba modula moraju imati istu namjenu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Jednak oblik ne jamči jednake napone ni raspored priključaka.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R10 | 1.3 | Usklađivanje naponskih razina</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Senzor se napaja naponom 5 V, a ulaz mikroupravljača dopušta najviše 3,3 V. Što treba provjeriti prije spajanja njegova izlaza?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Razinu izlaznog signala senzora i potrebu za prilagodbom napona.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R10</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Razinu izlaznog signala senzora i potrebu za prilagodbom napona.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Samo duljinu programa jer ona određuje dopušteni ulazni napon.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Razlučivost zaslona jer ona određuje električnu spojivost senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Samo boju vodiča jer napon napajanja jamči prikladan izlazni signal.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 1</text>
+      </tag>
+      <tag>
+        <text>1.3 Tehnička izvedba upravljačkog dijela URS-a</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Razumijevanje/2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Razumijevanje. 2.1 Senzori pomaka i tlaka – karakteristike i primjena. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi. Uključena su opća svojstva senzora: izlazni signal, mjerni raspon, osjetljivost i točnost.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R14 | 2.1 | Usporedba osjetljivosti</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Pri jednakoj promjeni mjerene veličine izlaz senzora A promijeni se za 20 mV, a senzora B za 5 mV. Što zaključujemo o osjetljivosti u tom području?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor A ima veću osjetljivost jer mu se izlaz više promijenio.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R14</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor A ima veću osjetljivost jer mu se izlaz više promijenio.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Oba senzora imaju jednaku osjetljivost jer mjere istu veličinu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor B ima veću osjetljivost jer mu se izlaz manje promijenio.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Osjetljivost se može odrediti samo prema veličini kućišta senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R15 | 2.1 | Usporedba rezultata s referentnom vrijednosti</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Referentna temperatura iznosi 25 °C. Senzor A pokazuje 25,2 °C, a senzor B pokazuje 27 °C. Koji je zaključak opravdan?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor A u tom mjerenju daje rezultat bliži referentnoj vrijednosti.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R15</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor A u tom mjerenju daje rezultat bliži referentnoj vrijednosti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor B u tom mjerenju daje rezultat bliži referentnoj vrijednosti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Oba senzora jednako su točna jer oba prikazuju temperaturu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor A sigurno je točniji pri svim temperaturama svojega raspona.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R16 | 2.1 | Stalno odstupanje mjerenja</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Senzor stalno pokazuje 3 °C više od referentnog termometra u više provjerenih mjernih točaka. Što ima smisla najprije razmotriti?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Provjeru uvjeta mjerenja i moguću kalibraciju senzora.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R16</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Brisanje programa jer stalno odstupanje dokazuje kvar memorije.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Zamjenu zaslona većim kako bi prikaz postao točniji.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Povećanje brzine motora kako bi se smanjila mjerna pogreška.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Provjeru uvjeta mjerenja i moguću kalibraciju senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R17 | 2.1 | Praćenje pomaka platforme</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Treba pratiti koliko se pomaknula klizna platforma. Koji je senzor najizravnije povezan s tom zadaćom?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor pomaka jer daje podatak o promjeni položaja.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R17</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor tlaka jer svaki pomak izravno određuje tlak.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor pomaka jer daje podatak o promjeni položaja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor razine jer svaka platforma ima promjenjivu razinu tekućine.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor temperature jer svaki pomak jednako zagrijava platformu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R18 | 2.1 | Nadzor tlaka u kompresoru</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sustav treba upozoriti na prenizak tlak zraka u spremniku kompresora. Koji je ulazni podatak potreban?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Podatak sa senzora tlaka zraka u spremniku.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R18</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Podatak sa senzora osvijetljenosti kućišta.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Podatak sa senzora razine vode u drugom spremniku.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Podatak sa senzora tlaka zraka u spremniku.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Podatak sa senzora položaja vrata prostorije.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.1 Senzori pomaka i tlaka – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Razumijevanje/2.2 Senzori razine i temperature – karakteristike i primjena</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Razumijevanje. 2.2 Senzori razine i temperature – karakteristike i primjena. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R11 | 2.2 | Detekcija zadane razine</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Senzor daje izlaz koji samo mijenja stanje kada razina vode dosegne zadanu visinu. Koji podatak sustav izravno dobiva?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Je li dosegnuta zadana razina vode.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R11</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Je li dosegnuta zadana razina vode.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kolika je točna visina vode u svakom trenutku.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Koliki je ukupni volumen vode koja je prošla cijevi.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kolika je temperatura vode u spremniku.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.2 Senzori razine i temperature – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R12 | 2.2 | Mjerni podatak i temperaturna sklopka</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto je za prikaz više različitih vrijednosti temperature prikladniji senzor koji daje mjerni podatak nego temperaturna sklopka s jednim pragom?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Mjerni podatak omogućuje razlikovanje više temperatura, a sklopka samo stanje praga.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R12</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Mjerni podatak omogućuje rad bez programa, a sklopka zahtijeva računalo opće namjene.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Temperaturna sklopka mjeri samo tlak, dok mjerni senzor mjeri temperaturu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Mjerni podatak omogućuje razlikovanje više temperatura, a sklopka samo stanje praga.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Temperaturna sklopka može prikazivati sve temperature, ali samo na većem zaslonu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.2 Senzori razine i temperature – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R13 | 2.2 | Odabir temperaturnog raspona</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Senzor ima mjerni raspon od −10 °C do 50 °C, a treba mjeriti temperaturu od 80 °C. Koji je ispravan zaključak?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Treba odabrati senzor čiji mjerni raspon obuhvaća 80 °C.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R13</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Treba zadržati senzor jer svaki temperaturni senzor mjeri sve temperature.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Treba odabrati senzor čiji mjerni raspon obuhvaća 80 °C.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dovoljno je u programu povećati najveću prikazanu vrijednost.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dovoljno je promijeniti mjernu jedinicu iz stupnjeva u postotke.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.2 Senzori razine i temperature – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R19 | 2.2 | Puni spremnik i zatvaranje ventila</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Senzor razine javlja da je spremnik pun, a voda i dalje dotječe kroz električno upravljani ventil. Što treba provjeriti u izlaznom dijelu?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Prima li ventil naredbu zatvaranja i može li je izvršiti.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R19</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može li tipkalo preuzeti ulogu programske memorije.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Prima li ventil naredbu zatvaranja i može li je izvršiti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Prikazuje li zaslon dovoljno znamenaka za temperaturu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Ima li senzor razine dovoljno širok temperaturni prikaz.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.2 Senzori razine i temperature – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R20 | 2.2 | Položaj senzora temperature</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto položaj senzora temperature može utjecati na rad sustava grijanja?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor mjeri lokalnu temperaturu, koja ne mora predstavljati cijeli prostor.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R20</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor mjeri lokalnu temperaturu, koja ne mora predstavljati cijeli prostor.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Položaj senzora određuje koliko programske memorije sustav može koristiti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Položaj senzora automatski mijenja programski prag uključivanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor postavljen bliže grijaču uvijek mjeri prosječnu temperaturu prostorije.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.2 Senzori razine i temperature – karakteristike i primjena</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Razumijevanje/2.3 Izvršni elementi, aktuatori i sučelja</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Razumijevanje. 2.3 Izvršni elementi, aktuatori i sučelja. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R21 | 2.3 | Senzor i pumpa u zalijevanju</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>U sustavu zalijevanja senzor vlažnosti tla i pumpa imaju različite uloge. Koji ih opis ispravno razlikuje?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Senzor daje podatak o tlu, a pumpa dovodi vodu.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R21</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Senzor daje podatak o tlu, a pumpa dovodi vodu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor dovodi vodu, a pumpa daje podatak o tlu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor i pumpa samo pohranjuju odluke programa.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Senzor i pumpa samo prikazuju stanje na zaslonu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R22 | 2.3 | Relej i zasebno napajani teret</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto relej može biti koristan kada mikroupravljač treba uključivati zasebno napajani teret?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Upravljački signal preko odgovarajućeg sklopa može preklapati kontakte u strujnom krugu tereta.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R22</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Relej omogućuje zanemarivanje dopuštene struje i napona njegovih kontakata.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kontakti releja stvaraju svu električnu energiju potrebnu priključenom teretu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Upravljački signal preko odgovarajućeg sklopa može preklapati kontakte u strujnom krugu tereta.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Relej automatski smanjuje svaki napon tereta na napon mikroupravljača.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R23 | 2.3 | Nazivne vrijednosti kontakata</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto pri izboru releja treba provjeriti dopuštenu struju i napon njegovih kontakata?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Kontakti moraju biti prikladni za električne uvjete priključenog tereta.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R23</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dopuštena struja kontakata određuje točnost svih priključenih senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Kontakti moraju biti prikladni za električne uvjete priključenog tereta.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kontakti određuju veličinu programske memorije mikroupravljača.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Dopušteni napon kontakata određuje broj znakova na zaslonu.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R24 | 2.3 | Provjera motora koji ne radi</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Motor se ne pokreće, iako mikroupravljač šalje ispravan signal pogonskom sklopu. Što je smisleno sljedeće provjeriti?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Napajanje motora i spojeve između pogonskog sklopa i motora.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R24</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Broj komentara unutar programa za očitanje senzora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Napajanje motora i spojeve između pogonskog sklopa i motora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Naziv datoteke u kojoj je spremljen izvorni program.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Veličinu slova kojima je na zaslonu ispisana poruka.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R28 | 2.3 | Uključivanje kapacitivnog tereta</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto uključivanje kapacitivnog tereta može kratkotrajno opteretiti izvor napajanja većom strujom?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Pri uključivanju poteče struja potrebna za punjenje kapaciteta.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R28</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kapacitivni teret stalno proizvodi struju koju vraća u izvor napajanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pri uključivanju poteče struja potrebna za punjenje kapaciteta.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pri uključivanju kapacitivni teret automatski povećava napon izvora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Kapacitivni teret pri uključivanju mora stvoriti magnetsko polje zavojnice.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R29 | 2.3 | Prenapon pri isključivanju zavojnice</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto se pri naglom prekidu struje kroz zavojnicu releja može pojaviti visok napon?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Zavojnica se suprotstavlja nagloj promjeni struje i oslobađa pohranjenu energiju.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R29</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Zavojnica se suprotstavlja nagloj promjeni struje i oslobađa pohranjenu energiju.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Zavojnica pri isključivanju pretvara sve kontakte releja u izvore napajanja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Zavojnica povećava napon zato što program više ne očitava njezino stanje.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Zavojnica pri isključivanju prestaje imati bilo kakav utjecaj na strujni krug.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R30 | 2.3 | Načelo djelovanja zaštitne diode</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zaštitna dioda uz zavojnicu istosmjernog releja ispravno je spojena kada tijekom normalnog napajanja zavojnice ne vodi. Zašto?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Pri isključivanju omogućuje nastavak struje zavojnice i ograničava prenapon.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R30</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Pri isključivanju povećava napon kako bi se mikroupravljač brže zaustavio.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tijekom rada povećava struju zavojnice tako da relej snažnije privlači kontakte.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tijekom rada preuzima ulogu napajanja i omogućuje odspajanje izvora.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Pri isključivanju omogućuje nastavak struje zavojnice i ograničava prenapon.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.3 Izvršni elementi, aktuatori i sučelja</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="category">
+    <category>
+      <text>$course$/top/URS - 1. i 2. cjelina/Razumijevanje/2.4 Pokazni elementi – LED i zasloni</text>
+    </category>
+    <info format="html">
+      <text><![CDATA[<p>Razumijevanje. 2.4 Pokazni elementi – LED i zasloni. Pitanja iz prve dvije cjeline predmeta Ugradbeni računalni sustavi.</p>]]></text>
+    </info>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R25 | 2.4 | Ograničenje jedne signalne LED</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto je LED prikladna za signalizaciju uključenosti, ali nije dovoljna za prikaz točne temperature?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Može jednostavno označiti stanje, ali sama ne prikazuje brojčanu vrijednost.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R25</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može prikazati brojčanu vrijednost samo ako joj uklonimo serijski otpornik.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može pohraniti temperaturu, ali je ne može poslati mikroupravljaču.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može točno izmjeriti temperaturu, ali ne može svijetliti tijekom mjerenja.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Može jednostavno označiti stanje, ali sama ne prikazuje brojčanu vrijednost.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.4 Pokazni elementi – LED i zasloni</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R26 | 2.4 | Prikaz temperature i tlaka</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Zašto je zaslon korisniji od jedne signalne LED kada treba prikazati temperaturu i tlak?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Može prikazati brojčane vrijednosti, jedinice i oznake mjerenih veličina.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R26</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može sam odrediti mjerne raspone senzora bez podataka proizvođača.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može zamijeniti oba senzora i samostalno izmjeriti temperaturu i tlak.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Može izravno napajati sve izvršne elemente priključene na sustav.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Može prikazati brojčane vrijednosti, jedinice i oznake mjerenih veličina.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.4 Pokazni elementi – LED i zasloni</text>
+      </tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>URS-R27 | 2.4 | Utjecaj serijskog otpora</text>
+    </name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Što će se u pravilu dogoditi sa strujom kroz LED ako povećamo serijski otpor uz isti napon napajanja?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p>Točan odgovor: Struja će se smanjiti, a LED će obično slabije svijetliti.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <penalty>0</penalty>
+    <hidden>0</hidden>
+    <idnumber>URS_C12_R27</idnumber>
+    <single>true</single>
+    <shuffleanswers>1</shuffleanswers>
+    <answernumbering>none</answernumbering>
+    <showstandardinstruction>1</showstandardinstruction>
+    <correctfeedback format="html">
+      <text/>
+    </correctfeedback>
+    <partiallycorrectfeedback format="html">
+      <text/>
+    </partiallycorrectfeedback>
+    <incorrectfeedback format="html">
+      <text/>
+    </incorrectfeedback>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Struja će se smanjiti, a LED će obično slabije svijetliti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Struja će ostati jednaka jer otpornik ne utječe na LED.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Struja će promijeniti smjer, a LED će svijetliti drugom bojom.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Struja će se povećati, a LED će obično jače svijetliti.</p>]]></text>
+      <feedback format="html">
+        <text/>
+      </feedback>
+    </answer>
+    <tags>
+      <tag>
+        <text>URS</text>
+      </tag>
+      <tag>
+        <text>Razumijevanje</text>
+      </tag>
+      <tag>
+        <text>Cjelina 2</text>
+      </tag>
+      <tag>
+        <text>2.4 Pokazni elementi – LED i zasloni</text>
+      </tag>
+    </tags>
+  </question>
+</quiz>

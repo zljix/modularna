@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": {
     "commonBook": {
       "title": "Zajednički udžbenik v23",
@@ -402,6 +402,256 @@
       "detail": "Oprema, učeničke ovlasti i provjere za B01–B28",
       "bytes": 242723,
       "sha256": "ad5dda536a911d2a1428331ec828d8b1a7b42ee72f62bd40d78e7fb2b803f31a"
+    },
+    "os-01": {
+      "title": "Nastavni priručnik v18",
+      "kind": "udzbenik",
+      "detail": "122 stranice; pet cjelina.",
+      "href": "materijali/os/skripta-v18.pdf",
+      "bytes": 5564229,
+      "sha256": "ec50ca9d36c53d05bfecd3629d1123078929f08b0ae5ab717050c4e815de3985"
+    },
+    "os-02": {
+      "title": "Trideset nastavnih prezentacija",
+      "kind": "lekcije",
+      "detail": "Odabrane lekcije T01–T34; T09 je izdanje v21.",
+      "href": "materijali/os/prezentacije-t01-t34.zip",
+      "bytes": 3046738,
+      "sha256": "e185236eea0f99e76c7c011fe99d8a53a4895e38b89fb89b593edda3a866d803"
+    },
+    "os-03": {
+      "title": "T09: Priprema instalacije Windowsa",
+      "kind": "lekcije",
+      "detail": "Zaseban pregled lekcije, v21.",
+      "href": "materijali/os/t09-priprema-instalacije-windows-v21.pdf",
+      "bytes": 225664,
+      "sha256": "af87176ba91ed2d6c7abad5f1f503c19a61912acdaa5e1c256dfde15cca9d6d3"
+    },
+    "os-04": {
+      "title": "Radna bilježnica",
+      "kind": "biljeznica",
+      "detail": "Učenička inačica, 62 stranice.",
+      "href": "materijali/os/radna-biljeznica.pdf",
+      "bytes": 2708672,
+      "sha256": "bfcf2e688a43ecb2b81653ac1c055e944a603e99a45524b92477aceed23d4258"
+    },
+    "os-05": {
+      "title": "Laboratorijske vježbe LV01–LV17",
+      "kind": "vjezbe",
+      "detail": "Sedamnaest učeničkih Word listova.",
+      "href": "materijali/os/laboratorijske-vjezbe-lv01-lv17-v2.zip",
+      "bytes": 666998,
+      "sha256": "ebe49be9e2db480ae8ce71a447e92c0d8422f1279a882e5c9e5f7d45473690f2"
+    },
+    "os-06": {
+      "title": "Ogledna praktična provjera od 60 minuta",
+      "kind": "provjere",
+      "detail": "Virtualni stroj, GPT, exFAT i NTFS; bez korisničkih računa.",
+      "href": "materijali/os/prakticna-provjera-60-min-ucenik.docx",
+      "bytes": 40435,
+      "sha256": "2aadc3cd6213e84938681cdefdd8ba8a127bdc584040823e8538c697e505c1c6"
+    },
+    "os-07": {
+      "title": "Interaktivne kartice za usmenu provjeru",
+      "kind": "provjere",
+      "detail": "Dvadeset kartica, 60 pitanja; radi bez mreže nakon preuzimanja.",
+      "href": "materijali/os/usmena-provjera-kartice.html",
+      "bytes": 23552,
+      "sha256": "ea67841a63ebfb848bef2573cea5bfcbf857e1f83f4cb1cac11526a2e23a488f"
+    },
+    "os-08": {
+      "title": "Praktična provjera: rezultati i bodovanje",
+      "kind": "rjesenja",
+      "detail": "30 bodova.",
+      "href": "materijali/os/prakticna-provjera-60-min-rjesenja.docx",
+      "bytes": 41110,
+      "sha256": "f5eff3540522a3da8d2389a4e68151e4695ae55d513a832abe9425e997184c91"
+    },
+    "os-09": {
+      "title": "Kratki odgovori za usmenu provjeru",
+      "kind": "rjesenja",
+      "detail": "Cjeline 1–2.",
+      "href": "materijali/os/usmena-provjera-rjesenja.docx",
+      "bytes": 41925,
+      "sha256": "80f35a40063ed6652040ee2d2609643e64e8aafeec2862e213fa2fb6c2137149"
+    },
+    "os-10": {
+      "title": "Rješenja radne bilježnice v13",
+      "kind": "rjesenja",
+      "detail": "Nastavnička inačica.",
+      "href": "materijali/os/radna-biljeznica-rjesenja-v13.pdf",
+      "bytes": 3352790,
+      "sha256": "d8d082f1c7ab9c1858c5301572d35b5df1c82fb82ac2a824aa2ca6e5443f9a80"
+    },
+    "os-11": {
+      "title": "zljixOS: simulator operacijskih sustava",
+      "kind": "vjezbe",
+      "detail": "Samostalno ponavljanje i učenje kroz misije.",
+      "href": "https://zljix.github.io/zljixOS/"
+    },
+    "os-12": {
+      "title": "Pet pisanih provjera s rješenjima",
+      "kind": "provjere",
+      "detail": "Inačice A/B i ključevi odvojeni su u arhivi.",
+      "href": "materijali/os/pisane-provjere-1-5.zip",
+      "bytes": 616787,
+      "sha256": "ba1d8f344996a8939dd8d4f573218fa1051c5232848cbde19bfd75796b415fa9"
+    },
+    "urs-01": {
+      "title": "Udžbenik v15",
+      "kind": "udzbenik",
+      "detail": "135 stranica.",
+      "href": "materijali/urs/udzbenik-v15.pdf",
+      "bytes": 8739968,
+      "sha256": "e8c044f88347d062b0219ee01f5a2f76ed68a318f9c0a4980509be3690e05071"
+    },
+    "urs-02": {
+      "title": "Radna bilježnica v3",
+      "kind": "biljeznica",
+      "detail": "57 stranica.",
+      "href": "materijali/urs/radna-biljeznica-v3.pdf",
+      "bytes": 1378509,
+      "sha256": "6a8427bf504422475a859c7c31e323b1c6b6163f2de04ee9bab57b46c17cb80c"
+    },
+    "urs-03": {
+      "title": "Dvadeset šest teorijskih prezentacija",
+      "kind": "lekcije",
+      "detail": "PDF, 2026./2027.",
+      "href": "materijali/urs/26-teorijskih-prezentacija.zip",
+      "bytes": 5522670,
+      "sha256": "12d6a4bc6a1ce453b7ded04d831c1fbdd2b4fca5201931237b63d4dbdd186787"
+    },
+    "urs-04": {
+      "title": "Radni listovi za Labos v10",
+      "kind": "vjezbe",
+      "detail": "LV01–LV16 i LV15B; 17 simulacijskih listova u Wordu.",
+      "href": "materijali/urs/labos-radni-listovi-v10.zip",
+      "bytes": 605658,
+      "sha256": "2a7179a1dc66358fd9cb7a10238ec2a7f74c6fb2d0fc710451384e6071f215c2"
+    },
+    "urs-05": {
+      "title": "Tri pisane provjere",
+      "kind": "provjere",
+      "detail": "Učenički primjerci u PDF-u.",
+      "href": "materijali/urs/tri-pisane-provjere.zip",
+      "bytes": 340747,
+      "sha256": "c5f32aa20a97aeb3c1641eaf81105f061044f5750f0588ac750e533d891ed898"
+    },
+    "urs-06": {
+      "title": "Rješenja triju pisanih provjera",
+      "kind": "rjesenja",
+      "detail": "Zasebna nastavna kopija u PDF-u.",
+      "href": "materijali/urs/rjesenja-triju-provjera.zip",
+      "bytes": 554252,
+      "sha256": "6d14781dc9518edfef4654343e757f74088c1c8f7d92f8b0ef764e41d738bc78"
+    },
+    "urs-07": {
+      "title": "Moodle: banka od 60 pitanja",
+      "kind": "provjere",
+      "detail": "XML za uvoz u Moodle.",
+      "href": "materijali/urs/moodle-60-pitanja.xml",
+      "bytes": 137073,
+      "sha256": "3543fd742982e9677d63cbb72270ad2356ce6f286d8ad46c29e0b683cf861128"
+    },
+    "urs-08": {
+      "title": "Kriteriji vrednovanja v2",
+      "kind": "nastavnik",
+      "detail": "2026./2027.",
+      "href": "materijali/urs/kriteriji-vrednovanja-v2.pdf",
+      "bytes": 246116,
+      "sha256": "a51d2e14b14494351efb671ff789412b42be644a9aef3841ce03183520d330c7"
+    },
+    "urs-09": {
+      "title": "Labos: nastavna putanja URS",
+      "kind": "vjezbe",
+      "detail": "U izborniku Nastavne putanje odaberi URS.",
+      "href": "https://zljix.github.io/labos/?izbornik=putanje"
+    },
+    "sis-01": {
+      "title": "Laboratorijske vježbe LV01–LV16 · učenici",
+      "kind": "vjezbe",
+      "detail": "2026./2027.; 16 Word obrazaca i uputa. Aktualni LV05; bez virtualnih diskova i instalacijskih paketa.",
+      "href": "materijali/sis/lv01-lv16-ucenici.zip",
+      "bytes": 700577,
+      "sha256": "6279bdd6a89faf743e0df6c9a4d949f9522600244696b854acb208488da66110"
+    },
+    "sis-02": {
+      "title": "LV05 · Pričuvne kopije i povrat · Word",
+      "kind": "vjezbe",
+      "detail": "Prošireni učenički obrazac, Windows + Ubuntu, 45 + 45 min. Povrat datoteke i provjera sadržaja; bez snimke cijelog VM-a.",
+      "href": "materijali/sis/lv05-pricuvne-kopije-obrazac.docx",
+      "bytes": 44895,
+      "sha256": "159818e59c04d9e6c0996327ee5e342dc7defa1375dafb9a91d12e83681187c0"
+    },
+    "sis-03": {
+      "title": "Godišnji izvedbeni kurikulum · Word",
+      "kind": "plan",
+      "detail": "4. razred, 2026./2027., 64 sata.",
+      "href": "materijali/sis/godisnji-plan.docx",
+      "bytes": 45757,
+      "sha256": "3f9b311d1f7460026aa2fffaadc4d666bdc1c8e8adfaf1091ffc0c9db5f88240"
+    },
+    "sis-04": {
+      "title": "Nastavnički ključ LV01–LV16 · Word",
+      "kind": "rjesenja",
+      "detail": "2026./2027.; očekivanja, nalazi, odgovori i kriteriji.",
+      "href": "materijali/sis/lv01-lv16-kljuc-word.docx",
+      "bytes": 59629,
+      "sha256": "4c8160e43aee8433b87816deae2c1d0cf61dfee0895ae9c5cb8da58523a63a4f"
+    },
+    "sis-05": {
+      "title": "Udžbenik · opširno izdanje v4",
+      "kind": "udzbenik",
+      "detail": "110 stranica; PDF prilagođen preuzimanju.",
+      "href": "materijali/sis/udzbenik-v4.pdf",
+      "bytes": 3101643,
+      "sha256": "2fd642d7af423f113aaa6a4ce500f26d2b95c7038f3b958840f29939d1ddd7f1"
+    },
+    "sis-06": {
+      "title": "Radna bilježnica s rješenjima",
+      "kind": "biljeznica",
+      "detail": "Javni PDF za rad i samoprovjeru; 2026./2027.",
+      "href": "materijali/sis/radna-biljeznica-s-rjesenjima.pdf",
+      "bytes": 559949,
+      "sha256": "86c7ecad4a661ca0d72c6b56203b5c987a3ba3bc6ce4cd870cfd5dd51ee4440b"
+    },
+    "sis-07": {
+      "title": "LV05 · Pričuvne kopije · kratki PDF",
+      "kind": "vjezbe",
+      "detail": "Kraći A4 list; uz prošireni Word obrazac s uputama.",
+      "href": "materijali/sis/lv05-pricuvne-kopije-sazetak.pdf",
+      "bytes": 97773,
+      "sha256": "39c5b578cec1ecd4f6d11c0a74956495780964c517b8bea735af99268a7b302b"
+    },
+    "sis-08": {
+      "title": "Nastavnički ključ LV01–LV16 · PDF",
+      "kind": "rjesenja",
+      "detail": "2026./2027.; očekivani rezultati, odgovori, kriteriji.",
+      "href": "materijali/sis/lv01-lv16-kljuc-pdf.pdf",
+      "bytes": 266903,
+      "sha256": "3c2d53aa5ade80cd2c6c605e7f04eebffe71ec86f715f15366fd2c52944eaa30"
+    },
+    "sis-09": {
+      "title": "Prezentacije · 26 nastavnih tema",
+      "kind": "lekcije",
+      "detail": "2026./2027.; arhiva od 26 statičnih PDF-ova.",
+      "href": "materijali/sis/26-nastavnih-prezentacija.zip",
+      "bytes": 6866768,
+      "sha256": "90ae1963bc4c9a703c3609de1f73a972e195aeeecd83e21b03e36ce93410b427"
+    },
+    "sis-10": {
+      "title": "Moodle · 80 pitanja s rješenjima",
+      "kind": "provjere",
+      "detail": "Pojmovi i razumijevanje po temama; XML za uvoz u Moodle, već s označenim odgovorima.",
+      "href": "materijali/sis/moodle-80-pitanja.xml",
+      "bytes": 200818,
+      "sha256": "38fe71ed1cbace114e29db85ee5c5ad899407093dc37022cc1c06c652a69df9a"
+    },
+    "sis-11": {
+      "title": "SISgame: Čuvari sustava",
+      "kind": "vjezbe",
+      "detail": "14 obrambenih simulacija u izmišljenim slučajevima.",
+      "href": "https://zljix.github.io/SISgame/"
     }
   },
   "courses": [
@@ -567,6 +817,76 @@
         "r2z",
         "r2T",
         "r2m"
+      ]
+    },
+    {
+      "id": "os",
+      "year": 3,
+      "short": "OS",
+      "title": "Operacijski sustavi",
+      "family": "os",
+      "track": "predmet",
+      "desc": "Operacijski sustavi, virtualni strojevi, instalacija, diskovi i datotečni sustavi.",
+      "note": "Virtualne vježbe izvodi prema učeničkim listovima. zljixOS služi za dodatno ponavljanje i uvježbavanje.",
+      "keys": [
+        "os-01",
+        "os-02",
+        "os-03",
+        "os-04",
+        "os-05",
+        "os-06",
+        "os-07",
+        "os-08",
+        "os-09",
+        "os-10",
+        "os-11",
+        "os-12"
+      ]
+    },
+    {
+      "id": "urs",
+      "short": "URS",
+      "year": 4,
+      "family": "urs",
+      "track": "predmet",
+      "title": "Ugradbeni računalni sustavi",
+      "fund": "64 sata",
+      "desc": "Mikroupravljači, senzori, aktuatori, sučelja i laboratorijske vježbe.",
+      "note": "Radni listovi v10 prate simulacijske vježbe. U Labosu otvori Nastavne putanje pa odaberi URS.",
+      "keys": [
+        "urs-01",
+        "urs-02",
+        "urs-03",
+        "urs-04",
+        "urs-05",
+        "urs-06",
+        "urs-07",
+        "urs-08",
+        "urs-09"
+      ]
+    },
+    {
+      "id": "sis",
+      "short": "SIS",
+      "year": 4,
+      "family": "sis",
+      "track": "predmet",
+      "title": "Sigurnost informacijskih sustava",
+      "fund": "64 sata",
+      "desc": "Zaštita podataka, pristupne ovlasti, integritet, pričuvne kopije i obrambene simulacije.",
+      "note": "SISgame je dodatna obrambena vježba. U LV05 potvrdi uspješan povrat po sadržaju vraćene datoteke.",
+      "keys": [
+        "sis-01",
+        "sis-02",
+        "sis-03",
+        "sis-04",
+        "sis-05",
+        "sis-06",
+        "sis-07",
+        "sis-08",
+        "sis-09",
+        "sis-10",
+        "sis-11"
       ]
     }
   ]
