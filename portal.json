@@ -1,0 +1,573 @@
+{
+  "updated": "2026-12-10",
+  "items": {
+    "commonBook": {
+      "title": "Zajednički udžbenik v23",
+      "kind": "udzbenik",
+      "href": "materijali/zajednicki/udzbenik-v23.pdf",
+      "detail": "IoT 1 i US 1",
+      "bytes": 3866387,
+      "sha256": "2d7deb2177ca7dfe1f9e54e145b1ba1b79ae8175df52453549f933f814123c01"
+    },
+    "commonWB": {
+      "title": "Radna bilježnica v16",
+      "kind": "biljeznica",
+      "href": "materijali/zajednicki/radna-biljeznica-v16.pdf",
+      "detail": "Učenička inačica",
+      "bytes": 3760321,
+      "sha256": "d2f6e942f707c6e5581569a021c11ce248bfa044fcef8745c347f605b3252815"
+    },
+    "commonKey": {
+      "title": "Rješenja radne bilježnice v16",
+      "kind": "rjesenja",
+      "href": "materijali/zajednicki/radna-biljeznica-v16-rjesenja.pdf",
+      "detail": "Nastavnička inačica",
+      "bytes": 4209722,
+      "sha256": "62a90e8e9fd641acc130d0728dd4867dbe4c51a8bc1072ac645216f394507ea7"
+    },
+    "i1GIK": {
+      "title": "Godišnji izvedbeni kurikul",
+      "kind": "plan",
+      "href": "materijali/iot-1/godisnji-plan.pdf",
+      "detail": "Aktualna osnovna varijanta",
+      "bytes": 305380,
+      "sha256": "968f1aede8b5ccf61d43afcdae980c54efca55061c7e56c90c8cd85bbd08b86a"
+    },
+    "i1VP": {
+      "title": "50 nastavnih priprema",
+      "kind": "nastavnik",
+      "href": "materijali/iot-1/nastavne-pripreme.zip",
+      "detail": "Word i PDF",
+      "bytes": 162364,
+      "sha256": "4feeb18d471a6b57905eb2e87e931d72836f5dec91b5a639dd3982a807dd891b"
+    },
+    "i1test": {
+      "title": "Sedam pisanih provjera",
+      "kind": "provjere",
+      "href": "materijali/iot-1/pisane-provjere.pdf",
+      "detail": "Učenički primjerak",
+      "bytes": 86733,
+      "sha256": "0e63ec319f09f5430a6791ffb8ca70757c619f1cd3d92a13079db8037b96edbb"
+    },
+    "i1keys": {
+      "title": "Izvedbena matrica, usmene kartice i ključevi",
+      "kind": "rjesenja",
+      "href": "materijali/iot-1/matrica-i-rjesenja.pdf",
+      "detail": "",
+      "bytes": 230126,
+      "sha256": "e2d400f053b254cfbc831d23faf53b9fe81b0707ff3230cf6d30f8b386744234"
+    },
+    "i1full": {
+      "title": "Cijeli komplet provjera i ključeva",
+      "kind": "rjesenja",
+      "href": "materijali/iot-1/provjere-i-rjesenja.zip",
+      "detail": "Word i PDF",
+      "bytes": 250737,
+      "sha256": "6c3ac1ba0ba530d85a08ff1b3511619e2ab3baab6f92506c6eb18debf68ce2df"
+    },
+    "u1GIK": {
+      "title": "Godišnji izvedbeni kurikul",
+      "kind": "plan",
+      "href": "materijali/us-1/godisnji-plan.pdf",
+      "detail": "65 VPUP / 75 UTR / 60 SAU",
+      "bytes": 302275,
+      "sha256": "dee0d7246d41b9ab6bda007451323cd436187e824431dde205544303811164a1"
+    },
+    "u1p": {
+      "title": "C3 radni listovi i provjere",
+      "kind": "provjere",
+      "href": "materijali/us-1/c3-radni-listovi-i-provjere.pdf",
+      "detail": "14 listova i dvije zamjenske praktične inačice",
+      "bytes": 193980,
+      "sha256": "8df882bc0fbce5c7538d7985cf3602ab0cb7bad811061444b55fa4bb91049240"
+    },
+    "u1t": {
+      "title": "C3 nastavničke pripreme i rješenja",
+      "kind": "rjesenja",
+      "href": "materijali/us-1/c3-nastavnicki-vodic.pdf",
+      "detail": "",
+      "bytes": 173971,
+      "sha256": "a9874bfb8b9d56d6e9a1ac3643b3cbd92ced10b6909fe9a5032ea058ecb77a62"
+    },
+    "u1z": {
+      "title": "C3 komplet za nastavu",
+      "kind": "nastavnik",
+      "href": "materijali/us-1/c3-cijeli-paket.zip",
+      "detail": "Word i PDF, ažurirano prema novijem GIK-u",
+      "bytes": 302535,
+      "sha256": "36f2688818cf4e9cbb88da2c702edbf56fb05992f187c92294c25b747d08b30b"
+    },
+    "i2b": {
+      "title": "Teorijski udžbenik",
+      "kind": "udzbenik",
+      "href": "materijali/iot-2/teorijski-udzbenik.pdf",
+      "detail": "",
+      "bytes": 5363842,
+      "sha256": "7e6e1ea090f1080e196dc86315551ae37c8a78c99a78148288b86c7bce421499"
+    },
+    "i2w": {
+      "title": "Teorijska radna bilježnica",
+      "kind": "biljeznica",
+      "href": "materijali/iot-2/teorijska-radna-biljeznica.pdf",
+      "detail": "",
+      "bytes": 2292370,
+      "sha256": "211b11e2afbc4bca8179ba81ba129ee0e20fa1c65ff7f204efacbadac5ed0e58"
+    },
+    "i2m": {
+      "title": "Matrica izvedbe i satnica",
+      "kind": "plan",
+      "href": "materijali/iot-2/matrica-izvedbe.pdf",
+      "detail": "",
+      "bytes": 167926,
+      "sha256": "b6700961855f9a19294ab39f4d85bbb7f11bc5b5ac66807c1b68bd14434eb51d"
+    },
+    "i2p": {
+      "title": "Paket nastavnih dopuna i rješenja",
+      "kind": "rjesenja",
+      "href": "materijali/iot-2/dopune-za-izvedbu.zip",
+      "detail": "",
+      "bytes": 1212872,
+      "sha256": "06a7a2ba756e574f2dd814e1da6e77cae632b340e73a877b8a2fe709b8f4cc88"
+    },
+    "i2a": {
+      "title": "Pet kontrolnih pokusa i obrazac potvrde",
+      "kind": "nastavnik",
+      "href": "materijali/iot-2/kontrolni-pokusi.pdf",
+      "detail": "",
+      "bytes": 91486,
+      "sha256": "b19a582e5e74e470bc5cf6a697dcdcaa30eb6cfb6d4c51ee34e182e5214ee3a6"
+    },
+    "u2b": {
+      "title": "Teorijski udžbenik",
+      "kind": "udzbenik",
+      "href": "materijali/us-2/teorijski-udzbenik.pdf",
+      "detail": "",
+      "bytes": 4330931,
+      "sha256": "667df76ef12936f44bef51e918838646f77037128a4ec726a720b90b888c2770"
+    },
+    "u2w": {
+      "title": "Teorijska radna bilježnica",
+      "kind": "biljeznica",
+      "href": "materijali/us-2/teorijska-radna-biljeznica.pdf",
+      "detail": "",
+      "bytes": 577055,
+      "sha256": "f1b67d99bf1ced481bd2a68b18a0dd7c32b4dcb5556ae952dabbe6875a9641ff"
+    },
+    "u2r": {
+      "title": "Radni listovi za 68 sati",
+      "kind": "biljeznica",
+      "href": "materijali/us-2/radni-listovi-68-sati.pdf",
+      "detail": "",
+      "bytes": 1242471,
+      "sha256": "17c650a6cbefbba0047aa19a1ff1b1bbc9c6407de48c7fd43f810392b780d160"
+    },
+    "u2nt": {
+      "title": "Nastavnički vodič, rješenja i 101 sat SAP-a",
+      "kind": "nastavnik",
+      "href": "materijali/us-2/vodic-i-rjesenja.pdf",
+      "detail": "",
+      "bytes": 478894,
+      "sha256": "d536b2ed32979986df7ad86e8b3ef4b619b8d64e609590346e890f3451967401"
+    },
+    "u2test": {
+      "title": "Pisane provjere A/B i praktične provjere",
+      "kind": "provjere",
+      "href": "materijali/us-2/ucenicke-provjere.pdf",
+      "detail": "",
+      "bytes": 156127,
+      "sha256": "1121e7580d382d908c28b5ec0fc490087b37d5e9dbb8b3d5ebe9a1c637572e40"
+    },
+    "u2keys": {
+      "title": "Rješenja i bodovanje provjera",
+      "kind": "rjesenja",
+      "href": "materijali/us-2/provjere-rjesenja-i-bodovanje.pdf",
+      "detail": "",
+      "bytes": 130572,
+      "sha256": "147714cfba3ff77d5554769d2c134b883191b1f6b4fe77a479059014e92d3752"
+    },
+    "u2pak": {
+      "title": "Cijeli komplet provjera i ključeva",
+      "kind": "rjesenja",
+      "href": "materijali/us-2/provjere-komplet.zip",
+      "detail": "Word i PDF",
+      "bytes": 250026,
+      "sha256": "8b9ca242d761e4e78c07747db70ad3566b234d8e4e5ba111f7a305d640beae3f"
+    },
+    "r1b": {
+      "title": "Udžbenik v9",
+      "kind": "udzbenik",
+      "href": "materijali/ruo-1/udzbenik-v9.pdf",
+      "detail": "",
+      "bytes": 9305569,
+      "sha256": "03a599ae2f1ff4794a709b77d73ae45096d6ec370320e6c5ba51836e4f2a1968"
+    },
+    "r1w": {
+      "title": "Radna bilježnica v9",
+      "kind": "biljeznica",
+      "href": "materijali/ruo-1/radna-biljeznica-v9.pdf",
+      "detail": "",
+      "bytes": 426908,
+      "sha256": "1bd6c5065002d6e7cb039a201163a6a174ba836eb285205746f761bbf527fec6"
+    },
+    "r1cards": {
+      "title": "Kraće kartice za 60 sati samostalnog rada",
+      "kind": "biljeznica",
+      "href": "materijali/ruo-1/kartice-samostalni-rad.pdf",
+      "detail": "Zamjena za odgovarajuće zadatke iz bilježnice",
+      "bytes": 76439,
+      "sha256": "c57a949ed6cc7c21386f101955dfa53c8acc530e5ebea63955dd2ea8a5ddd1e7"
+    },
+    "r1ck": {
+      "title": "Ključ uz kraće kartice",
+      "kind": "rjesenja",
+      "href": "materijali/ruo-1/kartice-samostalni-rad-kljuc.pdf",
+      "detail": "",
+      "bytes": 56374,
+      "sha256": "96483d298486dd3436ae3c07e3e42b7543ed9f37a744d40d67d30e0a21d8a6d5"
+    },
+    "r1gy": {
+      "title": "GIK v9",
+      "kind": "plan",
+      "href": "materijali/ruo-1/godisnji-plan-v9.pdf",
+      "detail": "",
+      "bytes": 646035,
+      "sha256": "18d6536b062b5035074235b29dbc929d40d1c6877361b5302bdd40d44c4b3254"
+    },
+    "r1pl": {
+      "title": "Izvedbeni plan v9",
+      "kind": "plan",
+      "href": "materijali/ruo-1/izvedbeni-plan-v9.pdf",
+      "detail": "",
+      "bytes": 410693,
+      "sha256": "c8f1b97666b6f05b9e4ba73693fbc1af4b71b543caa800d7c6c033999feac69d"
+    },
+    "r1lv": {
+      "title": "Laboratorijske vježbe i praktične provjere B01–B28",
+      "kind": "vjezbe",
+      "href": "materijali/ruo-1/laboratorijske-vjezbe-v9.pdf",
+      "detail": "",
+      "bytes": 637886,
+      "sha256": "fa95e15a5bb93bc3dc1c35f5ac459ecdf52a71c4ea9830a159563438ef7ce435"
+    },
+    "r1T": {
+      "title": "Nastavnički priručnik i kriteriji v9",
+      "kind": "nastavnik",
+      "href": "materijali/ruo-1/nastavnicki-prirucnik-v9.pdf",
+      "detail": "",
+      "bytes": 647411,
+      "sha256": "28a3739e44755eba43e9cf45eab10b0f0d4854ed687c82158c917ba217bc0456"
+    },
+    "r1examples": {
+      "title": "Primjeri, predlošci i proširena rješenja",
+      "kind": "rjesenja",
+      "href": "materijali/ruo-1/primjeri-i-prosirena-rjesenja.zip",
+      "detail": "Prilozi iz paketa v9",
+      "bytes": 1742205,
+      "sha256": "ad49f16679c99ac0f15141d149177059a760590cb7c75d95b530547dbd12a588"
+    },
+    "r2b": {
+      "title": "Cjeloviti udžbenik",
+      "kind": "udzbenik",
+      "href": "materijali/ruo-2/udzbenik.pdf",
+      "detail": "Aktualno izdanje, 120 stranica",
+      "bytes": 2050553,
+      "sha256": "99cf7bea743ccfe85e0720686089172e47fc1bc360c65dabe08c94a4e7d52254"
+    },
+    "r2w": {
+      "title": "Učenička radna bilježnica",
+      "kind": "biljeznica",
+      "href": "materijali/ruo-2/ucenicka-radna-biljeznica.pdf",
+      "detail": "42 radna lista",
+      "bytes": 772541,
+      "sha256": "494604b434a46db0f3277f727f699c2d7e9c59673f555e1e70ead6ee41cb4028"
+    },
+    "r2SAP": {
+      "title": "30 kartica za 101 sat samostalnog rada",
+      "kind": "biljeznica",
+      "href": "materijali/ruo-2/kartice-samostalni-rad.pdf",
+      "detail": "",
+      "bytes": 102114,
+      "sha256": "c914a10f966336649e8be809ac305e9f9fc30abe38233221b8c11d72a3669b00"
+    },
+    "r2pl": {
+      "title": "Izvedbeni raspored 121 praktičnog sata",
+      "kind": "vjezbe",
+      "href": "materijali/ruo-2/izvedbeni-raspored-i-vjezbe.pdf",
+      "detail": "64 praktična bloka i dodatak o sigurnosti",
+      "bytes": 358516,
+      "sha256": "7916ceadd11e3ed06e8235a926e28d020de23a5ee059fb50dd91eabb9ed0d1f9"
+    },
+    "r2m": {
+      "title": "Matrica 29 ishoda",
+      "kind": "plan",
+      "href": "materijali/ruo-2/matrica-ishoda.pdf",
+      "detail": "",
+      "bytes": 220146,
+      "sha256": "31b8bbf33084c1d5e7434c78112ec4cb819416a8d2cf50bfc086f11c16b2d928"
+    },
+    "r2T": {
+      "title": "Nastavničke pripreme i samostalni rad",
+      "kind": "nastavnik",
+      "href": "materijali/ruo-2/nastavnicka-razrada.pdf",
+      "detail": "73 vođena sata, nadopunjuje 30 sati sigurnosti",
+      "bytes": 226358,
+      "sha256": "ee6115a7ebc18f7d3068152e416ed410e94360728f42545db946d75ed245b1ff"
+    },
+    "r2k": {
+      "title": "Radna bilježnica s rješenjima",
+      "kind": "rjesenja",
+      "href": "materijali/ruo-2/radna-biljeznica-rjesenja.pdf",
+      "detail": "",
+      "bytes": 1058391,
+      "sha256": "a755b6921e1b9decfd971de407de6278f2a59c2d416e0e68cef4ea49c79b27dc"
+    },
+    "r2z": {
+      "title": "Radni prilozi i referentna rješenja",
+      "kind": "rjesenja",
+      "href": "materijali/ruo-2/radni-prilozi-i-rjesenja.zip",
+      "detail": "",
+      "bytes": 4921692,
+      "sha256": "7c5b4fcf64686172cdbe9412c3d26674e9838274fa826893fc82eec108387706"
+    },
+    "pb": {
+      "title": "Učenička skripta v3",
+      "kind": "udzbenik",
+      "href": "materijali/pmira/ucenicka-skripta-v3.pdf",
+      "detail": "Teorija, radni zadaci i samoprovjera",
+      "bytes": 1990864,
+      "sha256": "04fd6eaeab3ca178b17003fee577f8bd833c5518bb78f65b4ca18ef2d6268827"
+    },
+    "pg": {
+      "title": "GIK v2",
+      "kind": "plan",
+      "href": "materijali/pmira/godisnji-plan.pdf",
+      "detail": "",
+      "bytes": 281650,
+      "sha256": "cb52416222170a9cd408c49007da44ce9047451fd5459a179897751ad1e09056"
+    },
+    "pt": {
+      "title": "Nastavnički priručnik i usklađivanje GIK-a",
+      "kind": "nastavnik",
+      "href": "materijali/pmira/nastavnicki-prirucnik.pdf",
+      "detail": "",
+      "bytes": 229495,
+      "sha256": "3e416aaff8fe0303d95f1bf0e858d4877e87bdd008f5841536ec009f5c9bec7d"
+    },
+    "pl": {
+      "title": "Dvanaest laboratorijskih vježbi s početnim datotekama",
+      "kind": "vjezbe",
+      "href": "materijali/pmira/laboratorijske-vjezbe.zip",
+      "detail": "Četiri praktične provjere unutar vježbi",
+      "bytes": 1245311,
+      "sha256": "57d0da72d8aac866622571c66007ab607bccfdcd29d082eff7b2f0781125e98f"
+    },
+    "pp": {
+      "title": "Četiri pisane provjere",
+      "kind": "provjere",
+      "href": "materijali/pmira/pisane-provjere.zip",
+      "detail": "Word i PDF",
+      "bytes": 346057,
+      "sha256": "5054ba585aa62dd8f0c6f137b9ad58f929fc90547b372c1210483e2ab9ed2e37"
+    },
+    "pk": {
+      "title": "Rješenja, postupci i bodovanje",
+      "kind": "rjesenja",
+      "href": "materijali/pmira/rjesenja-i-bodovanje.zip",
+      "detail": "Pisane i praktične provjere",
+      "bytes": 171861,
+      "sha256": "ae8a2585629f937fb406ef86e4e59bb61ba5e23161bdaabde3db5c39579bb6d5"
+    },
+    "lab3": {
+      "title": "Labos: nastavne putanje za 3. razred",
+      "href": "https://zljix.github.io/labos/?izbornik=putanje",
+      "kind": "vjezbe",
+      "detail": "U aplikaciji odaberi pripadajući predmet."
+    },
+    "labi2": {
+      "title": "Labos: putanja IoT 2",
+      "href": "https://zljix.github.io/labos/?putanja=iot2",
+      "kind": "vjezbe",
+      "detail": "84 simulacijska dvosata."
+    },
+    "labu2": {
+      "title": "Labos: putanja US 2",
+      "href": "https://zljix.github.io/labos/?putanja=us2",
+      "kind": "vjezbe",
+      "detail": "78 simulacijskih dvosata; PLC R4."
+    },
+    "r1env": {
+      "title": "Postavljanje školskog okruženja",
+      "kind": "nastavnik",
+      "href": "materijali/ruo-1/postavljanje-skolskog-okruzenja.pdf",
+      "detail": "Oprema, učeničke ovlasti i provjere za B01–B28",
+      "bytes": 242723,
+      "sha256": "ad5dda536a911d2a1428331ec828d8b1a7b42ee72f62bd40d78e7fb2b803f31a"
+    }
+  },
+  "courses": [
+    {
+      "id": "iot-1",
+      "year": 3,
+      "short": "IoT 1",
+      "title": "Internet stvari 1",
+      "family": "iot",
+      "hours": [
+        65,
+        75,
+        60
+      ],
+      "desc": "Senzori, aktuatori, mrežni nadzor i programiranje.",
+      "keys": [
+        "commonBook",
+        "commonWB",
+        "lab3",
+        "i1test",
+        "i1keys",
+        "i1full",
+        "commonKey",
+        "i1VP",
+        "i1GIK"
+      ]
+    },
+    {
+      "id": "us-1",
+      "year": 3,
+      "short": "US 1",
+      "title": "Ugradbeni sustavi 1",
+      "family": "us",
+      "hours": [
+        65,
+        75,
+        60
+      ],
+      "desc": "Od dokumentacije i simuliranog prototipa do programa i provjere rada.",
+      "keys": [
+        "commonBook",
+        "commonWB",
+        "lab3",
+        "u1p",
+        "u1t",
+        "commonKey",
+        "u1z",
+        "i1VP",
+        "i1keys",
+        "u1GIK"
+      ],
+      "note": "Iz zajedničkih priprema koristi C1 i C4. Dva nova C3 dvosata su zamjenske inačice, ne dodatni sati."
+    },
+    {
+      "id": "ruo-1",
+      "year": 3,
+      "short": "RUO 1",
+      "title": "Računarstvo u oblaku 1",
+      "family": "ruo",
+      "hours": [
+        56,
+        84,
+        60
+      ],
+      "desc": "Oblačni modeli, pohrana, servisi i virtualizacija.",
+      "keys": [
+        "r1b",
+        "r1w",
+        "r1cards",
+        "r1lv",
+        "r1ck",
+        "r1examples",
+        "r1T",
+        "r1env",
+        "r1gy",
+        "r1pl"
+      ]
+    },
+    {
+      "id": "pmira",
+      "year": 3,
+      "short": "PMiRA",
+      "title": "Primijenjena matematika i računalni alati",
+      "family": "pmira",
+      "hours": [
+        35,
+        30,
+        10
+      ],
+      "desc": "Modeliranje, vjerojatnost, matrice, optimiranje, Newtonova metoda i logika.",
+      "keys": [
+        "pb",
+        "pl",
+        "pp",
+        "pk",
+        "pt",
+        "pg"
+      ]
+    },
+    {
+      "id": "iot-2",
+      "year": 4,
+      "short": "IoT 2",
+      "title": "Internet stvari 2",
+      "family": "iot",
+      "hours": [
+        56,
+        168,
+        101
+      ],
+      "desc": "Povezani sustavi, komunikacijski scenariji i pouzdanost mjerenja.",
+      "keys": [
+        "i2b",
+        "i2w",
+        "labi2",
+        "i2p",
+        "i2a",
+        "i2m"
+      ]
+    },
+    {
+      "id": "us-2",
+      "year": 4,
+      "short": "US 2",
+      "title": "Ugradbeni sustavi 2",
+      "family": "us",
+      "hours": [
+        68,
+        156,
+        101
+      ],
+      "desc": "Mikroupravljači, PLC, sučelja, protokoli i integrirani pokusi.",
+      "keys": [
+        "u2b",
+        "u2w",
+        "u2r",
+        "labu2",
+        "u2test",
+        "u2keys",
+        "u2pak",
+        "u2nt"
+      ],
+      "note": "Vježbe su simulacijske. U Labosu se koristi PLC R4."
+    },
+    {
+      "id": "ruo-2",
+      "year": 4,
+      "short": "RUO 2",
+      "title": "Računarstvo u oblaku 2",
+      "family": "ruo",
+      "hours": [
+        103,
+        121,
+        101
+      ],
+      "desc": "Pohrana, sigurnost, skaliranje, mreže i oblačne usluge.",
+      "keys": [
+        "r2b",
+        "r2w",
+        "r2SAP",
+        "r2pl",
+        "r2k",
+        "r2z",
+        "r2T",
+        "r2m"
+      ]
+    }
+  ]
+}
