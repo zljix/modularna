@@ -44,7 +44,7 @@
     e.preventDefault(); box.value=''; yearSelect.value=''; filter.value = a.dataset.quick; apply(true);
     document.querySelector('#katalog').scrollIntoView(); filter.focus({preventScroll:true});
   });
-  for (const a of document.querySelectorAll('.top nav a')) a.addEventListener('click', () => {
+  for (const a of document.querySelectorAll('.top nav a, [data-course-link]')) a.addEventListener('click', () => {
     box.value=''; yearSelect.value=''; filter.value=''; apply(true);
   });
   document.querySelector('#ponisti').addEventListener('click', () => { box.value=''; filter.value=''; yearSelect.value=''; apply(true); box.focus(); });

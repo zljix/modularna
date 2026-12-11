@@ -67,6 +67,13 @@ def subjects():
  return '<section class="year subject-year" id="predmeti" aria-labelledby="year-subjects"><div class="year-head"><h2 id="year-subjects">Predmetna nastava</h2><p>Operacijski sustavi, Ugradbeni računalni sustavi i Sigurnost informacijskih sustava</p></div><div class="courses">'+''.join(map(card,rows))+'</div></section>'
 shade = '<a href="#predmeti">Predmeti</a>' if any(c.get('track')=='predmet' for c in courses) else ''
 opts=''.join(f'<option value="{he(k)}">{he(v)}</option>' for k,v in kinds.items())
+def news_panel():
+ news=database.get('news')
+ if not news:return ''
+ allowed={c['id'] for c in courses}
+ assert all(x['id'] in allowed for x in news['courses'])
+ links=''.join(f'<li><a href="#{he(x["id"])}" data-course-link>{he(x["label"])}</a></li>' for x in news['courses'])
+ return f'<aside class="news" id="novosti" aria-labelledby="novosti-title"><h2 id="novosti-title">{he(news["heading"])}</h2><p>{he(news["summary"])}</p><ul>{links}</ul></aside>'
 (root/'index.html').write_text(f'''<!doctype html>
 <html lang="hr">
 <head>
@@ -84,9 +91,10 @@ opts=''.join(f'<option value="{he(k)}">{he(v)}</option>' for k,v in kinds.items(
   <section class="hero"><div class="wrap">
     <p class="kicker">Modularni projekti i predmetna nastava</p><h1>Modularna nastava</h1>
     <p>Udžbenici, radne bilježnice, vježbe i provjere za 3. i 4. razred. Odaberi predmet ili vrstu materijala.</p>
-    <div class="hero-links"><a href="#katalog">Pronađi materijal</a><a href="#katalog" data-quick="provjere">Provjere znanja</a><a href="#katalog" data-quick="rjesenja">Rješenja i ključevi</a></div>
+    <div class="hero-links"><a href="#katalog">Pronađi materijal</a><a href="#katalog" data-quick="provjere">Provjere znanja</a><a href="#katalog" data-quick="rjesenja">Rješenja i ključevi</a><a href="#novosti">Što je novo?</a></div>
   </div></section>
   <main class="wrap" id="katalog">
+    {news_panel()}
     <noscript><p class="nojs">Poveznice su dostupne bez JavaScripta. Za pretraživanje koristi Traži na stranici u pregledniku.</p></noscript>
     <form class="controls" role="search" aria-label="Filtriraj materijale" onsubmit="return false">
       <div class="fields">
@@ -100,7 +108,7 @@ opts=''.join(f'<option value="{he(k)}">{he(v)}</option>' for k,v in kinds.items(
     {year(3,'IoT 1, US 1, RUO 1 i PMiRA')}
     {year(4,'IoT 2, US 2 i RUO 2')}
     {subjects()}
-    <div class="banner"><strong>Praktični rad u IoT-u i US-u</strong>Pokus, simulacija i predaja rada otvaraju se u Labosu. Za učionicu bez interneta pogledaj <a href="https://zljix.github.io/labos/paketi/Labos_IoT_US_skolska_predaja.zip">školski paket Labosa</a>. Rješenja i nastavnički ključevi ovdje su javni i odvojeni od udžbenika i učeničkih bilježnica.</div>
+    <div class="banner"><strong>Praktični rad u IoT-u i US-u</strong><p><b>Vježbanje bez interneta:</b> otvori <a href="https://zljix.github.io/labos/">Labos</a> dok imaš internet. U „Status i offline” pričekaj poruku „Paket spreman za offline rad”. Zatim u istom pregledniku možeš raditi simulacije i izvesti projekt bez interneta.</p><p><b>Računi, dodjele i službene predaje:</b> <a href="https://zljix.github.io/labos/paketi/Labos_IoT_US_skolska_predaja.zip">školski paket Labosa (ZIP)</a> namijenjen je instalaciji na školski PHP/MySQL poslužitelj.</p><p>Rješenja i nastavnički ključevi ovdje su javni i odvojeni od udžbenika i učeničkih bilježnica.</p></div>
   </main>
   <footer><div class="wrap"><span>Modularna nastava · 3. i 4. razred</span><span><a href="https://github.com/zljix/modularna">Repozitorij</a> · <a href="#vrh">Na vrh</a></span></div></footer>
 </body></html>

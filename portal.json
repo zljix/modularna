@@ -5,9 +5,9 @@
       "title": "Zajednički udžbenik v23",
       "kind": "udzbenik",
       "href": "materijali/zajednicki/udzbenik-v23.pdf",
-      "detail": "IoT 1 i US 1",
-      "bytes": 3866387,
-      "sha256": "2d7deb2177ca7dfe1f9e54e145b1ba1b79ae8175df52453549f933f814123c01"
+      "detail": "IoT 1 i US 1. Uputa za praktični rad usklađena s Labosom; teorija i satnica nepromijenjene.",
+      "bytes": 4090136,
+      "sha256": "10d3d0569c1b973817275c1a606df2e1ee4fa39f110136ccc40b047e9e30d15e"
     },
     "commonWB": {
       "title": "Radna bilježnica v16",
@@ -454,7 +454,7 @@
     "os-07": {
       "title": "Interaktivne kartice za usmenu provjeru",
       "kind": "provjere",
-      "detail": "Dvadeset kartica, 60 pitanja; radi bez mreže nakon preuzimanja.",
+      "detail": "Cjeline 1–2. 20 kartica i 60 pitanja; radi bez mreže nakon preuzimanja.",
       "href": "materijali/os/usmena-provjera-kartice.html",
       "bytes": 23552,
       "sha256": "ea67841a63ebfb848bef2573cea5bfcbf857e1f83f4cb1cac11526a2e23a488f"
@@ -524,7 +524,7 @@
     "urs-04": {
       "title": "Radni listovi za Labos v10",
       "kind": "vjezbe",
-      "detail": "LV01–LV16 i LV15B; 17 simulacijskih listova u Wordu.",
+      "detail": "16 dvosatnih vježbi (LV01–LV16) i dodatna izvedba LV15B; ukupno 17 listova u Wordu.",
       "href": "materijali/urs/labos-radni-listovi-v10.zip",
       "bytes": 605658,
       "sha256": "2a7179a1dc66358fd9cb7a10238ec2a7f74c6fb2d0fc710451384e6071f215c2"
@@ -548,7 +548,7 @@
     "urs-07": {
       "title": "Moodle: banka od 60 pitanja",
       "kind": "provjere",
-      "detail": "XML za uvoz u Moodle.",
+      "detail": "Cjeline 1–2. 30 pitanja o pojmovima i 30 za razumijevanje; točni odgovori označeni u XML-u.",
       "href": "materijali/urs/moodle-60-pitanja.xml",
       "bytes": 137073,
       "sha256": "3543fd742982e9677d63cbb72270ad2356ce6f286d8ad46c29e0b683cf861128"
@@ -642,7 +642,7 @@
     "sis-10": {
       "title": "Moodle · 80 pitanja s rješenjima",
       "kind": "provjere",
-      "detail": "Pojmovi i razumijevanje po temama; XML za uvoz u Moodle, već s označenim odgovorima.",
+      "detail": "Cjeline 1–2. 40 pitanja o pojmovima i 40 za razumijevanje; točni odgovori označeni u XML-u.",
       "href": "materijali/sis/moodle-80-pitanja.xml",
       "bytes": 200818,
       "sha256": "38fe71ed1cbace114e29db85ee5c5ad899407093dc37022cc1c06c652a69df9a"
@@ -652,6 +652,54 @@
       "kind": "vjezbe",
       "detail": "14 obrambenih simulacija u izmišljenim slučajevima.",
       "href": "https://zljix.github.io/SISgame/"
+    },
+    "os-13": {
+      "title": "Godišnji izvedbeni kurikulum",
+      "kind": "plan",
+      "href": "materijali/os/godisnji-plan.docx",
+      "detail": "3.f, 2026./2027. 70 sati: 35 teorije i 35 laboratorijskih vježbi.",
+      "bytes": 41613,
+      "sha256": "a1336511e69590f1649bb45c1b509f480d6ec5452a108814cccbe3a36ada8f53"
+    },
+    "os-14": {
+      "title": "T09: Plan ploče za pripremu instalacije Windowsa",
+      "kind": "nastavnik",
+      "href": "materijali/os/t09-plan-ploce.docx",
+      "detail": "Sažeti Word plan za nastavnika; zasebno od prezentacije v21.",
+      "bytes": 42122,
+      "sha256": "2a7e092a6c2f1dbdec78082f3baebd5b7e175a14dc70888ccc801ad4e7fe5056"
+    },
+    "urs-10": {
+      "title": "Godišnji izvedbeni kurikulum",
+      "kind": "plan",
+      "href": "materijali/urs/godisnji-plan.docx",
+      "detail": "4.f, 2026./2027. 64 sata: 32 teorije i 32 laboratorijske vježbe.",
+      "bytes": 40428,
+      "sha256": "1e18d56d280696229d226f2405ca577f696bcc1fa0eb7c7bd3137ed3071f0004"
+    },
+    "urs-11": {
+      "title": "LV05: Pet senzora na stvarnom sklopu, uputa",
+      "kind": "biljeznica",
+      "href": "materijali/urs/lv05-pet-senzora-uputa.docx",
+      "detail": "Učenička uputa za fizičku vježbu; 20 bodova. Ovo nije simulacijski LV05 u Labosu.",
+      "bytes": 38200,
+      "sha256": "9e2e03bf999c039e7d80c832d2d946169e8e9b4cc06e23d9a4dc970b584c38e5"
+    },
+    "urs-12": {
+      "title": "LV05: Pet senzora, prazna rubrika za vrednovanje",
+      "kind": "rjesenja",
+      "href": "materijali/urs/lv05-pet-senzora-rubrika-prazna.xlsx",
+      "detail": "Prazni obrazac za 20 učenika. Za najavljenu provjeru: najmanje 11/20 i najmanje 2 u svakom od K1, K2 i K3. Simulacijski LV05 ima zaseban rubrikator /10.",
+      "bytes": 10257,
+      "sha256": "5cbc0aeafc28b45a0afe02ff3368fa445eee9778380fdd2d386a8a1d67b14dd2"
+    },
+    "sis-12": {
+      "title": "Kontrolni popis pripreme za LV01–LV16",
+      "kind": "nastavnik",
+      "href": "materijali/sis/kontrolni-popis-pripreme.docx",
+      "detail": "Što provjeriti na učeničkim virtualnim strojevima. U LV05 potvrđuje se povrat sadržaja, bez snimke cijelog stroja.",
+      "bytes": 40835,
+      "sha256": "e0c5e0a30a09bf5f78b618377e0909c24ea16849582e23bd7029a6472060c8bc"
     }
   },
   "courses": [
@@ -827,7 +875,7 @@
       "family": "os",
       "track": "predmet",
       "desc": "Operacijski sustavi, virtualni strojevi, instalacija, diskovi i datotečni sustavi.",
-      "note": "Virtualne vježbe izvodi prema učeničkim listovima. zljixOS služi za dodatno ponavljanje i uvježbavanje.",
+      "note": "35 sati teorije i 35 sati laboratorijskih vježbi: 17 dvosata i jedan sat analize portfolija.",
       "keys": [
         "os-01",
         "os-02",
@@ -840,8 +888,11 @@
         "os-09",
         "os-10",
         "os-11",
-        "os-12"
-      ]
+        "os-12",
+        "os-13",
+        "os-14"
+      ],
+      "fund": "70 sati"
     },
     {
       "id": "urs",
@@ -852,7 +903,7 @@
       "title": "Ugradbeni računalni sustavi",
       "fund": "64 sata",
       "desc": "Mikroupravljači, senzori, aktuatori, sučelja i laboratorijske vježbe.",
-      "note": "Radni listovi v10 prate simulacijske vježbe. U Labosu otvori Nastavne putanje pa odaberi URS.",
+      "note": "32 sata teorije i 32 sata vježbi. U Labosu se radi simulacijska inačica, a materijali „Pet senzora” odnose se na rad sa stvarnim sklopom.",
       "keys": [
         "urs-01",
         "urs-02",
@@ -862,7 +913,10 @@
         "urs-06",
         "urs-07",
         "urs-08",
-        "urs-09"
+        "urs-09",
+        "urs-10",
+        "urs-11",
+        "urs-12"
       ]
     },
     {
@@ -886,8 +940,31 @@
         "sis-08",
         "sis-09",
         "sis-10",
-        "sis-11"
+        "sis-11",
+        "sis-12"
       ]
     }
-  ]
+  ],
+  "news": {
+    "heading": "Dopunjeno 11. prosinca 2026.",
+    "summary": "Novi planovi, upute i obrasci. Zajednički udžbenik IoT 1 i US 1 sada upućuje na simulacije u Labosu.",
+    "courses": [
+      {
+        "id": "os",
+        "label": "OS: GIK i plan ploče T09"
+      },
+      {
+        "id": "urs",
+        "label": "URS: GIK, uputa i rubrika za LV05"
+      },
+      {
+        "id": "sis",
+        "label": "SIS: popis pripreme i opseg Moodle banke"
+      },
+      {
+        "id": "iot-1",
+        "label": "IoT 1 / US 1: zajednički udžbenik"
+      }
+    ]
+  }
 }

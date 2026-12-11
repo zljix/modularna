@@ -1,5 +1,5 @@
 {
-  "materijali/zajednicki/udzbenik-v23.pdf": "2d7deb2177ca7dfe1f9e54e145b1ba1b79ae8175df52453549f933f814123c01",
+  "materijali/zajednicki/udzbenik-v23.pdf": "10d3d0569c1b973817275c1a606df2e1ee4fa39f110136ccc40b047e9e30d15e",
   "materijali/zajednicki/radna-biljeznica-v16.pdf": "d2f6e942f707c6e5581569a021c11ce248bfa044fcef8745c347f605b3252815",
   "materijali/zajednicki/radna-biljeznica-v16-rjesenja.pdf": "62a90e8e9fd641acc130d0728dd4867dbe4c51a8bc1072ac645216f394507ea7",
   "materijali/iot-1/godisnji-plan.pdf": "968f1aede8b5ccf61d43afcdae980c54efca55061c7e56c90c8cd85bbd08b86a",
@@ -75,5 +75,11 @@
   "materijali/sis/lv05-pricuvne-kopije-sazetak.pdf": "39c5b578cec1ecd4f6d11c0a74956495780964c517b8bea735af99268a7b302b",
   "materijali/sis/lv01-lv16-kljuc-pdf.pdf": "3c2d53aa5ade80cd2c6c605e7f04eebffe71ec86f715f15366fd2c52944eaa30",
   "materijali/sis/26-nastavnih-prezentacija.zip": "90ae1963bc4c9a703c3609de1f73a972e195aeeecd83e21b03e36ce93410b427",
-  "materijali/sis/moodle-80-pitanja.xml": "38fe71ed1cbace114e29db85ee5c5ad899407093dc37022cc1c06c652a69df9a"
+  "materijali/sis/moodle-80-pitanja.xml": "38fe71ed1cbace114e29db85ee5c5ad899407093dc37022cc1c06c652a69df9a",
+  "materijali/os/godisnji-plan.docx": "a1336511e69590f1649bb45c1b509f480d6ec5452a108814cccbe3a36ada8f53",
+  "materijali/os/t09-plan-ploce.docx": "2a7e092a6c2f1dbdec78082f3baebd5b7e175a14dc70888ccc801ad4e7fe5056",
+  "materijali/urs/godisnji-plan.docx": "1e18d56d280696229d226f2405ca577f696bcc1fa0eb7c7bd3137ed3071f0004",
+  "materijali/urs/lv05-pet-senzora-uputa.docx": "9e2e03bf999c039e7d80c832d2d946169e8e9b4cc06e23d9a4dc970b584c38e5",
+  "materijali/urs/lv05-pet-senzora-rubrika-prazna.xlsx": "5cbc0aeafc28b45a0afe02ff3368fa445eee9778380fdd2d386a8a1d67b14dd2",
+  "materijali/sis/kontrolni-popis-pripreme.docx": "e0c5e0a30a09bf5f78b618377e0909c24ea16849582e23bd7029a6472060c8bc"
 }
